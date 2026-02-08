@@ -1,0 +1,2286 @@
+site,date,signal_type,risk_type,action_closed
+Site_1,15-01-2023,Training Gap,Lifting,0
+Site_1,27-01-2023,Training Gap,Electrical,0
+Site_1,11-01-2023,Near Miss,Confined Space,1
+Site_1,17-01-2023,Training Gap,Electrical,0
+Site_1,23-01-2023,Equipment Defect,Electrical,1
+Site_1,05-01-2023,Near Miss,Confined Space,0
+Site_1,25-01-2023,Unsafe Act,Confined Space,1
+Site_1,27-01-2023,Near Miss,Working at Height,0
+Site_1,23-01-2023,Overdue Inspection,Traffic,1
+Site_1,22-01-2023,Unsafe Act,Electrical,1
+Site_1,01-02-2023,Unsafe Act,Confined Space,0
+Site_1,17-02-2023,Unsafe Act,Confined Space,1
+Site_1,08-02-2023,Equipment Defect,Electrical,1
+Site_1,28-02-2023,Overdue Inspection,Confined Space,1
+Site_1,12-02-2023,Training Gap,Confined Space,0
+Site_1,07-02-2023,Training Gap,Electrical,1
+Site_1,06-02-2023,Overdue Inspection,Confined Space,1
+Site_1,22-03-2023,Training Gap,Fire,1
+Site_1,13-03-2023,Overdue Inspection,Electrical,0
+Site_1,08-03-2023,Unsafe Act,Lifting,0
+Site_1,26-03-2023,Overdue Inspection,Confined Space,1
+Site_1,20-03-2023,Overdue Inspection,Electrical,1
+Site_1,23-03-2023,Overdue Inspection,Lifting,0
+Site_1,11-03-2023,Unsafe Act,Electrical,0
+Site_1,06-03-2023,Training Gap,Traffic,1
+Site_1,28-03-2023,Near Miss,Electrical,1
+Site_1,27-03-2023,Training Gap,Traffic,1
+Site_1,07-03-2023,Overdue Inspection,Confined Space,1
+Site_1,12-03-2023,Unsafe Act,Traffic,1
+Site_1,11-03-2023,Overdue Inspection,Confined Space,1
+Site_1,24-04-2023,Near Miss,Confined Space,1
+Site_1,22-04-2023,Near Miss,Fire,1
+Site_1,11-04-2023,Near Miss,Traffic,0
+Site_1,28-04-2023,Near Miss,Confined Space,0
+Site_1,28-04-2023,Overdue Inspection,Working at Height,1
+Site_1,22-04-2023,Equipment Defect,Electrical,0
+Site_1,14-04-2023,Overdue Inspection,Traffic,1
+Site_1,03-04-2023,Training Gap,Confined Space,1
+Site_1,14-04-2023,Near Miss,Electrical,0
+Site_1,22-05-2023,Training Gap,Lifting,0
+Site_1,23-05-2023,Near Miss,Lifting,1
+Site_1,17-05-2023,Unsafe Act,Working at Height,0
+Site_1,10-05-2023,Near Miss,Confined Space,0
+Site_1,27-05-2023,Training Gap,Working at Height,0
+Site_1,21-05-2023,Training Gap,Lifting,0
+Site_1,04-05-2023,Overdue Inspection,Traffic,0
+Site_1,01-05-2023,Unsafe Act,Working at Height,0
+Site_1,08-05-2023,Equipment Defect,Electrical,0
+Site_1,27-06-2023,Overdue Inspection,Electrical,1
+Site_1,25-06-2023,Unsafe Act,Fire,0
+Site_1,16-06-2023,Overdue Inspection,Electrical,1
+Site_1,04-06-2023,Equipment Defect,Working at Height,1
+Site_1,14-06-2023,Unsafe Act,Working at Height,1
+Site_1,22-06-2023,Overdue Inspection,Lifting,1
+Site_1,04-06-2023,Unsafe Act,Lifting,0
+Site_1,07-06-2023,Equipment Defect,Working at Height,0
+Site_1,23-07-2023,Unsafe Act,Confined Space,1
+Site_1,12-07-2023,Overdue Inspection,Confined Space,1
+Site_1,05-07-2023,Near Miss,Lifting,1
+Site_1,05-07-2023,Training Gap,Traffic,1
+Site_1,07-07-2023,Near Miss,Traffic,0
+Site_1,23-07-2023,Equipment Defect,Working at Height,1
+Site_1,21-07-2023,Unsafe Act,Fire,0
+Site_1,12-07-2023,Unsafe Act,Electrical,0
+Site_1,18-07-2023,Training Gap,Traffic,0
+Site_1,01-07-2023,Training Gap,Electrical,0
+Site_1,11-07-2023,Training Gap,Electrical,1
+Site_1,17-07-2023,Unsafe Act,Confined Space,0
+Site_1,02-07-2023,Training Gap,Traffic,1
+Site_1,23-07-2023,Near Miss,Confined Space,1
+Site_1,28-08-2023,Training Gap,Electrical,1
+Site_1,09-08-2023,Unsafe Act,Confined Space,1
+Site_1,05-08-2023,Equipment Defect,Lifting,0
+Site_1,27-08-2023,Unsafe Act,Electrical,1
+Site_1,15-08-2023,Equipment Defect,Electrical,0
+Site_1,19-08-2023,Unsafe Act,Fire,0
+Site_1,03-08-2023,Training Gap,Traffic,1
+Site_1,19-08-2023,Overdue Inspection,Lifting,0
+Site_1,04-08-2023,Overdue Inspection,Confined Space,0
+Site_1,08-08-2023,Equipment Defect,Electrical,1
+Site_1,28-08-2023,Equipment Defect,Confined Space,0
+Site_1,06-09-2023,Unsafe Act,Working at Height,1
+Site_1,17-09-2023,Equipment Defect,Fire,0
+Site_1,11-09-2023,Near Miss,Working at Height,1
+Site_1,25-09-2023,Near Miss,Fire,0
+Site_1,16-09-2023,Near Miss,Fire,1
+Site_1,11-09-2023,Equipment Defect,Electrical,0
+Site_1,13-09-2023,Overdue Inspection,Traffic,0
+Site_1,27-09-2023,Training Gap,Working at Height,0
+Site_1,24-09-2023,Overdue Inspection,Working at Height,1
+Site_1,20-09-2023,Training Gap,Working at Height,0
+Site_1,25-09-2023,Unsafe Act,Electrical,1
+Site_1,16-10-2023,Equipment Defect,Confined Space,0
+Site_1,20-10-2023,Unsafe Act,Lifting,1
+Site_1,23-10-2023,Equipment Defect,Lifting,0
+Site_1,12-10-2023,Equipment Defect,Lifting,1
+Site_1,23-10-2023,Overdue Inspection,Electrical,1
+Site_1,21-10-2023,Unsafe Act,Traffic,1
+Site_1,13-10-2023,Training Gap,Working at Height,1
+Site_1,11-10-2023,Overdue Inspection,Lifting,1
+Site_1,28-10-2023,Training Gap,Fire,1
+Site_1,19-10-2023,Training Gap,Electrical,0
+Site_1,05-11-2023,Unsafe Act,Electrical,0
+Site_1,03-11-2023,Equipment Defect,Traffic,1
+Site_1,22-11-2023,Training Gap,Electrical,1
+Site_1,14-11-2023,Training Gap,Traffic,1
+Site_1,08-11-2023,Equipment Defect,Working at Height,1
+Site_1,23-12-2023,Overdue Inspection,Electrical,1
+Site_1,13-12-2023,Overdue Inspection,Lifting,1
+Site_1,01-12-2023,Equipment Defect,Working at Height,0
+Site_1,27-12-2023,Equipment Defect,Fire,0
+Site_1,19-12-2023,Overdue Inspection,Lifting,1
+Site_1,16-12-2023,Training Gap,Electrical,0
+Site_1,09-12-2023,Equipment Defect,Confined Space,1
+Site_1,21-12-2023,Unsafe Act,Confined Space,1
+Site_1,23-12-2023,Training Gap,Confined Space,1
+Site_1,28-12-2023,Near Miss,Fire,1
+Site_1,26-01-2024,Unsafe Act,Working at Height,1
+Site_1,25-01-2024,Equipment Defect,Traffic,0
+Site_1,11-01-2024,Unsafe Act,Electrical,0
+Site_1,03-01-2024,Near Miss,Electrical,1
+Site_1,17-01-2024,Training Gap,Confined Space,0
+Site_1,03-01-2024,Near Miss,Fire,0
+Site_1,17-01-2024,Training Gap,Traffic,1
+Site_1,25-01-2024,Unsafe Act,Confined Space,1
+Site_1,19-01-2024,Near Miss,Traffic,1
+Site_1,01-01-2024,Unsafe Act,Electrical,0
+Site_1,16-01-2024,Training Gap,Lifting,0
+Site_1,13-01-2024,Equipment Defect,Lifting,0
+Site_1,09-01-2024,Overdue Inspection,Lifting,1
+Site_1,20-02-2024,Unsafe Act,Fire,0
+Site_1,09-02-2024,Training Gap,Working at Height,0
+Site_1,26-02-2024,Training Gap,Working at Height,0
+Site_1,03-02-2024,Near Miss,Fire,1
+Site_1,05-02-2024,Training Gap,Lifting,1
+Site_1,13-02-2024,Training Gap,Lifting,1
+Site_1,09-02-2024,Overdue Inspection,Traffic,0
+Site_1,21-02-2024,Overdue Inspection,Electrical,1
+Site_1,10-02-2024,Equipment Defect,Fire,1
+Site_1,12-02-2024,Equipment Defect,Lifting,1
+Site_1,09-02-2024,Training Gap,Lifting,1
+Site_1,28-02-2024,Equipment Defect,Confined Space,0
+Site_1,19-02-2024,Equipment Defect,Working at Height,0
+Site_1,12-03-2024,Near Miss,Confined Space,1
+Site_1,13-03-2024,Unsafe Act,Fire,0
+Site_1,06-03-2024,Overdue Inspection,Lifting,0
+Site_1,11-03-2024,Training Gap,Confined Space,0
+Site_1,27-03-2024,Training Gap,Electrical,1
+Site_1,16-03-2024,Near Miss,Fire,1
+Site_1,12-03-2024,Overdue Inspection,Traffic,0
+Site_1,06-03-2024,Training Gap,Traffic,0
+Site_1,16-04-2024,Overdue Inspection,Lifting,0
+Site_1,20-04-2024,Overdue Inspection,Lifting,1
+Site_1,13-04-2024,Equipment Defect,Electrical,1
+Site_1,04-04-2024,Near Miss,Traffic,1
+Site_1,23-04-2024,Equipment Defect,Traffic,0
+Site_1,17-04-2024,Overdue Inspection,Lifting,0
+Site_1,02-04-2024,Training Gap,Electrical,0
+Site_1,14-04-2024,Overdue Inspection,Lifting,0
+Site_1,22-04-2024,Overdue Inspection,Electrical,1
+Site_1,22-04-2024,Overdue Inspection,Working at Height,1
+Site_1,08-04-2024,Training Gap,Electrical,1
+Site_1,22-04-2024,Equipment Defect,Electrical,1
+Site_1,16-04-2024,Training Gap,Working at Height,1
+Site_1,21-05-2024,Near Miss,Lifting,1
+Site_1,05-05-2024,Near Miss,Electrical,1
+Site_1,03-05-2024,Equipment Defect,Electrical,1
+Site_1,03-05-2024,Training Gap,Traffic,1
+Site_1,17-05-2024,Training Gap,Fire,0
+Site_1,18-05-2024,Unsafe Act,Traffic,0
+Site_1,18-05-2024,Training Gap,Electrical,1
+Site_1,13-05-2024,Near Miss,Lifting,1
+Site_1,20-05-2024,Near Miss,Confined Space,1
+Site_1,15-05-2024,Training Gap,Traffic,0
+Site_1,02-05-2024,Unsafe Act,Traffic,1
+Site_1,23-05-2024,Equipment Defect,Working at Height,0
+Site_1,08-05-2024,Overdue Inspection,Traffic,1
+Site_1,05-05-2024,Near Miss,Traffic,1
+Site_1,21-06-2024,Overdue Inspection,Confined Space,1
+Site_1,26-06-2024,Near Miss,Electrical,1
+Site_1,26-06-2024,Unsafe Act,Fire,1
+Site_1,02-06-2024,Near Miss,Working at Height,1
+Site_1,20-06-2024,Overdue Inspection,Working at Height,1
+Site_1,09-06-2024,Equipment Defect,Lifting,0
+Site_1,09-06-2024,Overdue Inspection,Fire,1
+Site_1,22-06-2024,Unsafe Act,Confined Space,0
+Site_1,14-06-2024,Near Miss,Lifting,1
+Site_1,01-07-2024,Training Gap,Fire,0
+Site_1,27-07-2024,Overdue Inspection,Electrical,1
+Site_1,28-07-2024,Unsafe Act,Working at Height,1
+Site_1,28-07-2024,Unsafe Act,Lifting,0
+Site_1,24-07-2024,Near Miss,Confined Space,0
+Site_1,13-08-2024,Near Miss,Confined Space,1
+Site_1,10-08-2024,Near Miss,Lifting,1
+Site_1,19-08-2024,Unsafe Act,Lifting,1
+Site_1,03-08-2024,Unsafe Act,Lifting,1
+Site_1,06-08-2024,Unsafe Act,Working at Height,1
+Site_1,17-08-2024,Training Gap,Lifting,0
+Site_1,21-08-2024,Unsafe Act,Traffic,1
+Site_1,15-08-2024,Training Gap,Lifting,0
+Site_1,19-08-2024,Training Gap,Electrical,0
+Site_1,01-08-2024,Near Miss,Working at Height,0
+Site_1,19-09-2024,Near Miss,Fire,1
+Site_1,22-09-2024,Overdue Inspection,Fire,1
+Site_1,19-09-2024,Near Miss,Lifting,0
+Site_1,16-09-2024,Unsafe Act,Lifting,0
+Site_1,14-09-2024,Near Miss,Traffic,1
+Site_1,03-09-2024,Overdue Inspection,Working at Height,0
+Site_1,03-09-2024,Unsafe Act,Confined Space,0
+Site_1,21-09-2024,Equipment Defect,Traffic,0
+Site_1,19-09-2024,Near Miss,Electrical,1
+Site_1,16-09-2024,Training Gap,Electrical,1
+Site_1,08-09-2024,Unsafe Act,Fire,1
+Site_1,11-10-2024,Near Miss,Working at Height,1
+Site_1,07-10-2024,Training Gap,Confined Space,0
+Site_1,15-10-2024,Unsafe Act,Traffic,1
+Site_1,14-10-2024,Overdue Inspection,Lifting,0
+Site_1,17-10-2024,Equipment Defect,Fire,1
+Site_1,09-10-2024,Training Gap,Working at Height,0
+Site_1,21-10-2024,Unsafe Act,Traffic,1
+Site_1,06-10-2024,Equipment Defect,Working at Height,0
+Site_1,26-10-2024,Equipment Defect,Fire,1
+Site_1,01-10-2024,Training Gap,Confined Space,1
+Site_1,27-10-2024,Near Miss,Confined Space,0
+Site_1,23-10-2024,Unsafe Act,Working at Height,1
+Site_1,06-10-2024,Equipment Defect,Lifting,1
+Site_1,03-10-2024,Equipment Defect,Lifting,1
+Site_1,23-11-2024,Overdue Inspection,Lifting,1
+Site_1,18-11-2024,Overdue Inspection,Working at Height,0
+Site_1,14-11-2024,Training Gap,Traffic,1
+Site_1,07-11-2024,Unsafe Act,Lifting,1
+Site_1,21-11-2024,Training Gap,Working at Height,1
+Site_1,19-11-2024,Unsafe Act,Electrical,1
+Site_1,24-11-2024,Near Miss,Traffic,1
+Site_1,17-11-2024,Overdue Inspection,Lifting,1
+Site_1,04-11-2024,Unsafe Act,Confined Space,0
+Site_1,23-11-2024,Training Gap,Traffic,0
+Site_1,26-11-2024,Near Miss,Electrical,0
+Site_1,05-11-2024,Overdue Inspection,Confined Space,1
+Site_1,13-11-2024,Near Miss,Working at Height,0
+Site_1,02-12-2024,Near Miss,Fire,0
+Site_1,09-12-2024,Training Gap,Working at Height,0
+Site_1,18-12-2024,Unsafe Act,Electrical,0
+Site_1,18-12-2024,Equipment Defect,Lifting,1
+Site_1,18-12-2024,Unsafe Act,Fire,1
+Site_1,18-12-2024,Near Miss,Working at Height,1
+Site_1,04-12-2024,Unsafe Act,Electrical,1
+Site_1,24-12-2024,Overdue Inspection,Fire,0
+Site_1,15-12-2024,Overdue Inspection,Fire,0
+Site_1,19-12-2024,Unsafe Act,Fire,1
+Site_1,26-12-2024,Unsafe Act,Traffic,1
+Site_1,18-12-2024,Equipment Defect,Electrical,1
+Site_1,10-12-2024,Overdue Inspection,Working at Height,0
+Site_2,24-01-2023,Overdue Inspection,Electrical,1
+Site_2,26-01-2023,Overdue Inspection,Fire,1
+Site_2,22-01-2023,Training Gap,Confined Space,1
+Site_2,01-01-2023,Near Miss,Working at Height,1
+Site_2,16-01-2023,Unsafe Act,Confined Space,1
+Site_2,16-02-2023,Training Gap,Working at Height,0
+Site_2,26-02-2023,Unsafe Act,Traffic,0
+Site_2,26-02-2023,Near Miss,Confined Space,1
+Site_2,03-02-2023,Training Gap,Fire,1
+Site_2,11-02-2023,Unsafe Act,Traffic,1
+Site_2,17-02-2023,Training Gap,Lifting,1
+Site_2,13-02-2023,Unsafe Act,Fire,0
+Site_2,28-02-2023,Training Gap,Lifting,0
+Site_2,23-02-2023,Equipment Defect,Working at Height,1
+Site_2,28-02-2023,Unsafe Act,Fire,1
+Site_2,23-03-2023,Training Gap,Lifting,1
+Site_2,14-03-2023,Overdue Inspection,Lifting,1
+Site_2,14-03-2023,Equipment Defect,Fire,0
+Site_2,12-03-2023,Training Gap,Electrical,1
+Site_2,21-03-2023,Overdue Inspection,Electrical,0
+Site_2,27-03-2023,Equipment Defect,Electrical,0
+Site_2,07-03-2023,Overdue Inspection,Confined Space,0
+Site_2,26-04-2023,Equipment Defect,Confined Space,1
+Site_2,15-04-2023,Overdue Inspection,Confined Space,0
+Site_2,26-04-2023,Equipment Defect,Confined Space,1
+Site_2,06-04-2023,Unsafe Act,Confined Space,1
+Site_2,14-04-2023,Unsafe Act,Fire,0
+Site_2,23-04-2023,Unsafe Act,Working at Height,1
+Site_2,17-04-2023,Near Miss,Electrical,0
+Site_2,01-05-2023,Training Gap,Fire,0
+Site_2,02-05-2023,Unsafe Act,Confined Space,1
+Site_2,04-05-2023,Unsafe Act,Confined Space,0
+Site_2,12-05-2023,Near Miss,Lifting,1
+Site_2,08-05-2023,Equipment Defect,Electrical,1
+Site_2,25-05-2023,Training Gap,Working at Height,1
+Site_2,26-05-2023,Overdue Inspection,Fire,1
+Site_2,21-06-2023,Training Gap,Fire,0
+Site_2,12-06-2023,Equipment Defect,Traffic,1
+Site_2,18-06-2023,Equipment Defect,Traffic,1
+Site_2,18-06-2023,Training Gap,Working at Height,0
+Site_2,06-06-2023,Equipment Defect,Fire,0
+Site_2,10-06-2023,Unsafe Act,Traffic,1
+Site_2,18-06-2023,Overdue Inspection,Lifting,1
+Site_2,21-06-2023,Equipment Defect,Working at Height,0
+Site_2,24-06-2023,Near Miss,Electrical,1
+Site_2,28-06-2023,Near Miss,Fire,1
+Site_2,16-06-2023,Unsafe Act,Electrical,0
+Site_2,25-06-2023,Training Gap,Lifting,0
+Site_2,26-06-2023,Near Miss,Electrical,1
+Site_2,25-06-2023,Training Gap,Traffic,1
+Site_2,08-07-2023,Near Miss,Confined Space,0
+Site_2,15-07-2023,Near Miss,Confined Space,0
+Site_2,03-07-2023,Overdue Inspection,Lifting,0
+Site_2,18-07-2023,Equipment Defect,Traffic,1
+Site_2,10-07-2023,Training Gap,Working at Height,1
+Site_2,26-07-2023,Unsafe Act,Fire,1
+Site_2,13-07-2023,Near Miss,Fire,1
+Site_2,18-07-2023,Equipment Defect,Traffic,1
+Site_2,23-07-2023,Overdue Inspection,Traffic,0
+Site_2,12-07-2023,Unsafe Act,Confined Space,0
+Site_2,18-07-2023,Near Miss,Confined Space,0
+Site_2,13-08-2023,Overdue Inspection,Confined Space,0
+Site_2,08-08-2023,Overdue Inspection,Lifting,1
+Site_2,12-08-2023,Unsafe Act,Electrical,1
+Site_2,18-08-2023,Equipment Defect,Confined Space,1
+Site_2,02-08-2023,Equipment Defect,Lifting,1
+Site_2,12-08-2023,Training Gap,Working at Height,1
+Site_2,05-08-2023,Equipment Defect,Confined Space,0
+Site_2,20-08-2023,Equipment Defect,Working at Height,0
+Site_2,18-08-2023,Unsafe Act,Fire,1
+Site_2,15-08-2023,Training Gap,Confined Space,1
+Site_2,11-09-2023,Training Gap,Lifting,1
+Site_2,23-09-2023,Equipment Defect,Confined Space,1
+Site_2,13-09-2023,Near Miss,Electrical,1
+Site_2,13-09-2023,Overdue Inspection,Traffic,1
+Site_2,04-09-2023,Equipment Defect,Lifting,0
+Site_2,12-09-2023,Unsafe Act,Confined Space,0
+Site_2,01-09-2023,Training Gap,Working at Height,1
+Site_2,22-09-2023,Training Gap,Traffic,1
+Site_2,05-10-2023,Unsafe Act,Traffic,0
+Site_2,07-10-2023,Unsafe Act,Confined Space,1
+Site_2,14-10-2023,Overdue Inspection,Lifting,1
+Site_2,21-10-2023,Near Miss,Working at Height,1
+Site_2,19-10-2023,Unsafe Act,Electrical,1
+Site_2,06-10-2023,Equipment Defect,Confined Space,1
+Site_2,19-10-2023,Unsafe Act,Fire,1
+Site_2,16-11-2023,Training Gap,Working at Height,1
+Site_2,02-11-2023,Training Gap,Confined Space,1
+Site_2,21-11-2023,Unsafe Act,Electrical,1
+Site_2,25-11-2023,Unsafe Act,Working at Height,1
+Site_2,09-11-2023,Equipment Defect,Lifting,1
+Site_2,10-11-2023,Training Gap,Fire,0
+Site_2,01-12-2023,Unsafe Act,Working at Height,1
+Site_2,27-12-2023,Overdue Inspection,Traffic,1
+Site_2,07-12-2023,Unsafe Act,Working at Height,0
+Site_2,23-12-2023,Training Gap,Working at Height,0
+Site_2,04-12-2023,Unsafe Act,Working at Height,1
+Site_2,23-12-2023,Overdue Inspection,Electrical,1
+Site_2,24-12-2023,Near Miss,Fire,1
+Site_2,25-12-2023,Equipment Defect,Electrical,1
+Site_2,12-12-2023,Training Gap,Electrical,1
+Site_2,22-12-2023,Unsafe Act,Working at Height,1
+Site_2,28-12-2023,Near Miss,Fire,1
+Site_2,24-12-2023,Training Gap,Fire,0
+Site_2,23-12-2023,Equipment Defect,Fire,0
+Site_2,28-12-2023,Equipment Defect,Confined Space,0
+Site_2,05-01-2024,Equipment Defect,Electrical,0
+Site_2,18-01-2024,Training Gap,Fire,1
+Site_2,19-01-2024,Equipment Defect,Fire,0
+Site_2,12-01-2024,Equipment Defect,Fire,1
+Site_2,02-01-2024,Equipment Defect,Lifting,1
+Site_2,09-01-2024,Equipment Defect,Confined Space,1
+Site_2,06-02-2024,Overdue Inspection,Fire,1
+Site_2,21-02-2024,Near Miss,Fire,1
+Site_2,14-02-2024,Equipment Defect,Traffic,0
+Site_2,09-02-2024,Near Miss,Confined Space,0
+Site_2,20-02-2024,Equipment Defect,Traffic,1
+Site_2,19-02-2024,Training Gap,Lifting,0
+Site_2,14-02-2024,Near Miss,Traffic,1
+Site_2,17-02-2024,Training Gap,Lifting,0
+Site_2,06-02-2024,Near Miss,Working at Height,1
+Site_2,27-02-2024,Equipment Defect,Fire,1
+Site_2,24-02-2024,Training Gap,Fire,1
+Site_2,25-02-2024,Training Gap,Confined Space,0
+Site_2,18-02-2024,Near Miss,Confined Space,1
+Site_2,01-02-2024,Near Miss,Confined Space,0
+Site_2,03-03-2024,Near Miss,Electrical,1
+Site_2,13-03-2024,Equipment Defect,Fire,0
+Site_2,13-03-2024,Unsafe Act,Confined Space,1
+Site_2,16-03-2024,Overdue Inspection,Confined Space,1
+Site_2,23-03-2024,Near Miss,Working at Height,1
+Site_2,19-03-2024,Overdue Inspection,Traffic,0
+Site_2,10-03-2024,Overdue Inspection,Fire,1
+Site_2,27-03-2024,Unsafe Act,Traffic,1
+Site_2,17-03-2024,Equipment Defect,Lifting,0
+Site_2,17-04-2024,Training Gap,Confined Space,0
+Site_2,25-04-2024,Equipment Defect,Traffic,1
+Site_2,24-04-2024,Equipment Defect,Working at Height,0
+Site_2,24-04-2024,Equipment Defect,Lifting,0
+Site_2,19-04-2024,Training Gap,Lifting,1
+Site_2,24-04-2024,Overdue Inspection,Electrical,0
+Site_2,01-04-2024,Training Gap,Working at Height,1
+Site_2,24-04-2024,Training Gap,Confined Space,1
+Site_2,27-04-2024,Overdue Inspection,Confined Space,1
+Site_2,01-04-2024,Equipment Defect,Working at Height,1
+Site_2,10-04-2024,Overdue Inspection,Electrical,0
+Site_2,28-05-2024,Unsafe Act,Traffic,0
+Site_2,28-05-2024,Unsafe Act,Electrical,0
+Site_2,18-05-2024,Training Gap,Traffic,1
+Site_2,02-05-2024,Training Gap,Lifting,0
+Site_2,27-05-2024,Near Miss,Electrical,1
+Site_2,08-05-2024,Overdue Inspection,Electrical,1
+Site_2,14-05-2024,Training Gap,Traffic,1
+Site_2,20-05-2024,Near Miss,Fire,0
+Site_2,11-05-2024,Training Gap,Confined Space,0
+Site_2,04-05-2024,Near Miss,Working at Height,1
+Site_2,12-05-2024,Unsafe Act,Confined Space,1
+Site_2,06-06-2024,Training Gap,Fire,1
+Site_2,02-06-2024,Unsafe Act,Traffic,1
+Site_2,17-06-2024,Training Gap,Traffic,0
+Site_2,19-06-2024,Training Gap,Electrical,0
+Site_2,23-06-2024,Unsafe Act,Traffic,1
+Site_2,13-06-2024,Unsafe Act,Electrical,0
+Site_2,12-06-2024,Unsafe Act,Confined Space,1
+Site_2,03-06-2024,Overdue Inspection,Traffic,1
+Site_2,19-06-2024,Overdue Inspection,Confined Space,0
+Site_2,16-06-2024,Near Miss,Confined Space,1
+Site_2,04-06-2024,Unsafe Act,Working at Height,0
+Site_2,19-06-2024,Equipment Defect,Lifting,0
+Site_2,13-06-2024,Overdue Inspection,Confined Space,1
+Site_2,04-06-2024,Overdue Inspection,Electrical,1
+Site_2,05-07-2024,Overdue Inspection,Fire,1
+Site_2,13-07-2024,Training Gap,Traffic,1
+Site_2,27-07-2024,Near Miss,Fire,0
+Site_2,03-07-2024,Near Miss,Working at Height,1
+Site_2,13-07-2024,Training Gap,Lifting,0
+Site_2,11-07-2024,Overdue Inspection,Lifting,1
+Site_2,11-07-2024,Overdue Inspection,Electrical,1
+Site_2,12-07-2024,Equipment Defect,Fire,1
+Site_2,13-07-2024,Near Miss,Working at Height,1
+Site_2,12-07-2024,Equipment Defect,Lifting,0
+Site_2,08-07-2024,Equipment Defect,Electrical,1
+Site_2,05-07-2024,Unsafe Act,Electrical,1
+Site_2,21-07-2024,Unsafe Act,Lifting,1
+Site_2,08-08-2024,Overdue Inspection,Confined Space,1
+Site_2,02-08-2024,Near Miss,Fire,0
+Site_2,18-08-2024,Near Miss,Fire,0
+Site_2,17-08-2024,Equipment Defect,Electrical,0
+Site_2,23-08-2024,Overdue Inspection,Traffic,1
+Site_2,02-08-2024,Training Gap,Working at Height,1
+Site_2,17-08-2024,Equipment Defect,Confined Space,1
+Site_2,22-09-2024,Unsafe Act,Confined Space,0
+Site_2,06-09-2024,Equipment Defect,Confined Space,1
+Site_2,10-09-2024,Unsafe Act,Electrical,1
+Site_2,18-09-2024,Near Miss,Traffic,1
+Site_2,02-09-2024,Training Gap,Lifting,1
+Site_2,16-10-2024,Overdue Inspection,Confined Space,1
+Site_2,21-10-2024,Equipment Defect,Fire,1
+Site_2,27-10-2024,Unsafe Act,Confined Space,0
+Site_2,07-10-2024,Unsafe Act,Confined Space,0
+Site_2,05-10-2024,Training Gap,Lifting,1
+Site_2,26-10-2024,Overdue Inspection,Working at Height,1
+Site_2,22-10-2024,Equipment Defect,Lifting,0
+Site_2,04-10-2024,Overdue Inspection,Confined Space,1
+Site_2,01-10-2024,Unsafe Act,Electrical,1
+Site_2,21-10-2024,Unsafe Act,Electrical,0
+Site_2,15-10-2024,Unsafe Act,Electrical,1
+Site_2,03-10-2024,Overdue Inspection,Fire,1
+Site_2,25-10-2024,Overdue Inspection,Traffic,1
+Site_2,02-11-2024,Unsafe Act,Traffic,1
+Site_2,10-11-2024,Equipment Defect,Working at Height,1
+Site_2,28-11-2024,Equipment Defect,Lifting,0
+Site_2,04-11-2024,Equipment Defect,Working at Height,0
+Site_2,16-11-2024,Near Miss,Electrical,1
+Site_2,14-11-2024,Unsafe Act,Confined Space,1
+Site_2,26-11-2024,Training Gap,Lifting,0
+Site_2,16-12-2024,Equipment Defect,Electrical,1
+Site_2,13-12-2024,Overdue Inspection,Confined Space,1
+Site_2,27-12-2024,Unsafe Act,Lifting,1
+Site_2,06-12-2024,Near Miss,Electrical,1
+Site_2,01-12-2024,Equipment Defect,Traffic,0
+Site_3,22-01-2023,Equipment Defect,Fire,1
+Site_3,14-01-2023,Unsafe Act,Working at Height,1
+Site_3,09-01-2023,Unsafe Act,Lifting,1
+Site_3,16-01-2023,Training Gap,Fire,0
+Site_3,05-01-2023,Near Miss,Confined Space,0
+Site_3,28-01-2023,Equipment Defect,Working at Height,1
+Site_3,25-01-2023,Overdue Inspection,Confined Space,0
+Site_3,17-02-2023,Overdue Inspection,Fire,1
+Site_3,23-02-2023,Equipment Defect,Confined Space,1
+Site_3,10-02-2023,Training Gap,Working at Height,0
+Site_3,14-02-2023,Unsafe Act,Working at Height,1
+Site_3,27-02-2023,Near Miss,Lifting,1
+Site_3,25-02-2023,Equipment Defect,Electrical,1
+Site_3,26-02-2023,Equipment Defect,Lifting,0
+Site_3,23-03-2023,Unsafe Act,Fire,1
+Site_3,20-03-2023,Training Gap,Working at Height,0
+Site_3,27-03-2023,Near Miss,Confined Space,0
+Site_3,09-03-2023,Overdue Inspection,Traffic,1
+Site_3,24-03-2023,Training Gap,Confined Space,1
+Site_3,01-03-2023,Unsafe Act,Electrical,1
+Site_3,16-04-2023,Overdue Inspection,Working at Height,0
+Site_3,15-04-2023,Near Miss,Lifting,1
+Site_3,15-04-2023,Unsafe Act,Electrical,1
+Site_3,05-04-2023,Overdue Inspection,Confined Space,1
+Site_3,18-04-2023,Unsafe Act,Working at Height,1
+Site_3,23-04-2023,Overdue Inspection,Electrical,0
+Site_3,17-04-2023,Unsafe Act,Working at Height,0
+Site_3,15-04-2023,Unsafe Act,Working at Height,1
+Site_3,20-05-2023,Unsafe Act,Confined Space,1
+Site_3,28-05-2023,Equipment Defect,Working at Height,1
+Site_3,03-05-2023,Training Gap,Working at Height,1
+Site_3,16-05-2023,Unsafe Act,Electrical,1
+Site_3,19-05-2023,Overdue Inspection,Confined Space,0
+Site_3,21-05-2023,Training Gap,Fire,0
+Site_3,20-05-2023,Equipment Defect,Lifting,1
+Site_3,09-05-2023,Unsafe Act,Traffic,0
+Site_3,12-06-2023,Equipment Defect,Traffic,0
+Site_3,17-06-2023,Training Gap,Electrical,1
+Site_3,14-06-2023,Near Miss,Confined Space,0
+Site_3,16-06-2023,Overdue Inspection,Working at Height,1
+Site_3,07-06-2023,Unsafe Act,Electrical,1
+Site_3,19-06-2023,Near Miss,Electrical,1
+Site_3,18-06-2023,Training Gap,Fire,1
+Site_3,14-06-2023,Training Gap,Electrical,1
+Site_3,10-07-2023,Unsafe Act,Electrical,0
+Site_3,13-07-2023,Unsafe Act,Working at Height,1
+Site_3,04-07-2023,Training Gap,Lifting,0
+Site_3,25-07-2023,Equipment Defect,Confined Space,0
+Site_3,25-07-2023,Unsafe Act,Confined Space,1
+Site_3,04-07-2023,Unsafe Act,Lifting,0
+Site_3,12-07-2023,Overdue Inspection,Traffic,1
+Site_3,18-07-2023,Unsafe Act,Traffic,0
+Site_3,18-07-2023,Unsafe Act,Fire,1
+Site_3,25-07-2023,Near Miss,Traffic,0
+Site_3,23-07-2023,Near Miss,Fire,0
+Site_3,08-07-2023,Training Gap,Lifting,1
+Site_3,22-07-2023,Equipment Defect,Confined Space,1
+Site_3,01-07-2023,Overdue Inspection,Traffic,0
+Site_3,26-08-2023,Near Miss,Confined Space,0
+Site_3,26-08-2023,Unsafe Act,Traffic,1
+Site_3,04-08-2023,Near Miss,Electrical,0
+Site_3,12-08-2023,Overdue Inspection,Working at Height,0
+Site_3,22-08-2023,Near Miss,Fire,0
+Site_3,12-08-2023,Unsafe Act,Lifting,0
+Site_3,05-08-2023,Unsafe Act,Lifting,1
+Site_3,11-09-2023,Near Miss,Lifting,1
+Site_3,07-09-2023,Overdue Inspection,Confined Space,0
+Site_3,25-09-2023,Equipment Defect,Traffic,1
+Site_3,26-09-2023,Near Miss,Lifting,1
+Site_3,04-09-2023,Unsafe Act,Electrical,1
+Site_3,26-09-2023,Unsafe Act,Confined Space,1
+Site_3,20-09-2023,Training Gap,Traffic,0
+Site_3,18-09-2023,Overdue Inspection,Confined Space,0
+Site_3,08-09-2023,Unsafe Act,Working at Height,1
+Site_3,19-09-2023,Training Gap,Working at Height,1
+Site_3,11-09-2023,Overdue Inspection,Electrical,0
+Site_3,26-09-2023,Overdue Inspection,Traffic,1
+Site_3,10-10-2023,Equipment Defect,Fire,1
+Site_3,19-10-2023,Equipment Defect,Electrical,0
+Site_3,16-10-2023,Unsafe Act,Fire,1
+Site_3,10-10-2023,Training Gap,Confined Space,1
+Site_3,26-10-2023,Equipment Defect,Traffic,1
+Site_3,28-10-2023,Near Miss,Electrical,1
+Site_3,18-11-2023,Equipment Defect,Traffic,1
+Site_3,13-11-2023,Near Miss,Lifting,1
+Site_3,17-11-2023,Unsafe Act,Working at Height,1
+Site_3,18-11-2023,Unsafe Act,Lifting,1
+Site_3,08-11-2023,Training Gap,Lifting,0
+Site_3,26-11-2023,Unsafe Act,Fire,1
+Site_3,19-12-2023,Unsafe Act,Working at Height,1
+Site_3,09-12-2023,Unsafe Act,Confined Space,0
+Site_3,09-12-2023,Training Gap,Lifting,1
+Site_3,02-12-2023,Overdue Inspection,Lifting,1
+Site_3,06-12-2023,Overdue Inspection,Lifting,1
+Site_3,06-12-2023,Near Miss,Electrical,0
+Site_3,07-12-2023,Near Miss,Fire,1
+Site_3,03-12-2023,Overdue Inspection,Working at Height,1
+Site_3,05-12-2023,Near Miss,Electrical,0
+Site_3,18-12-2023,Training Gap,Confined Space,1
+Site_3,13-01-2024,Overdue Inspection,Traffic,1
+Site_3,23-01-2024,Unsafe Act,Traffic,1
+Site_3,16-01-2024,Training Gap,Lifting,1
+Site_3,16-01-2024,Unsafe Act,Working at Height,1
+Site_3,19-01-2024,Unsafe Act,Lifting,1
+Site_3,19-01-2024,Unsafe Act,Confined Space,0
+Site_3,14-01-2024,Near Miss,Working at Height,0
+Site_3,22-01-2024,Unsafe Act,Lifting,1
+Site_3,23-01-2024,Equipment Defect,Working at Height,0
+Site_3,27-02-2024,Training Gap,Fire,0
+Site_3,17-02-2024,Overdue Inspection,Lifting,1
+Site_3,12-02-2024,Training Gap,Lifting,0
+Site_3,22-02-2024,Equipment Defect,Working at Height,1
+Site_3,05-02-2024,Overdue Inspection,Electrical,0
+Site_3,24-02-2024,Near Miss,Traffic,1
+Site_3,19-02-2024,Training Gap,Fire,0
+Site_3,23-02-2024,Near Miss,Lifting,1
+Site_3,27-02-2024,Overdue Inspection,Lifting,1
+Site_3,21-02-2024,Unsafe Act,Confined Space,1
+Site_3,21-02-2024,Equipment Defect,Fire,1
+Site_3,06-02-2024,Training Gap,Lifting,0
+Site_3,25-02-2024,Unsafe Act,Traffic,0
+Site_3,03-02-2024,Near Miss,Working at Height,0
+Site_3,12-03-2024,Near Miss,Working at Height,1
+Site_3,12-03-2024,Equipment Defect,Lifting,1
+Site_3,13-03-2024,Near Miss,Traffic,1
+Site_3,21-03-2024,Training Gap,Confined Space,1
+Site_3,22-03-2024,Near Miss,Lifting,1
+Site_3,16-03-2024,Unsafe Act,Fire,1
+Site_3,13-03-2024,Unsafe Act,Working at Height,0
+Site_3,16-04-2024,Training Gap,Working at Height,0
+Site_3,23-04-2024,Unsafe Act,Confined Space,1
+Site_3,18-04-2024,Training Gap,Working at Height,1
+Site_3,22-04-2024,Near Miss,Lifting,1
+Site_3,17-04-2024,Unsafe Act,Fire,1
+Site_3,28-04-2024,Overdue Inspection,Lifting,1
+Site_3,23-04-2024,Equipment Defect,Traffic,1
+Site_3,01-04-2024,Near Miss,Confined Space,1
+Site_3,25-04-2024,Overdue Inspection,Working at Height,1
+Site_3,20-04-2024,Overdue Inspection,Confined Space,1
+Site_3,13-04-2024,Unsafe Act,Traffic,1
+Site_3,07-04-2024,Unsafe Act,Working at Height,0
+Site_3,17-05-2024,Overdue Inspection,Electrical,1
+Site_3,24-05-2024,Equipment Defect,Lifting,0
+Site_3,04-05-2024,Unsafe Act,Lifting,1
+Site_3,11-05-2024,Overdue Inspection,Lifting,0
+Site_3,17-05-2024,Overdue Inspection,Lifting,0
+Site_3,12-05-2024,Overdue Inspection,Working at Height,1
+Site_3,11-05-2024,Training Gap,Working at Height,0
+Site_3,06-05-2024,Overdue Inspection,Fire,1
+Site_3,09-05-2024,Training Gap,Confined Space,0
+Site_3,03-05-2024,Training Gap,Traffic,0
+Site_3,01-06-2024,Equipment Defect,Traffic,1
+Site_3,15-06-2024,Equipment Defect,Lifting,1
+Site_3,26-06-2024,Unsafe Act,Electrical,1
+Site_3,10-06-2024,Near Miss,Traffic,1
+Site_3,26-06-2024,Equipment Defect,Traffic,1
+Site_3,27-06-2024,Training Gap,Lifting,0
+Site_3,05-06-2024,Unsafe Act,Working at Height,1
+Site_3,08-06-2024,Training Gap,Traffic,1
+Site_3,19-06-2024,Equipment Defect,Fire,0
+Site_3,11-06-2024,Near Miss,Fire,1
+Site_3,19-06-2024,Training Gap,Electrical,1
+Site_3,11-07-2024,Unsafe Act,Fire,0
+Site_3,15-07-2024,Training Gap,Fire,1
+Site_3,06-07-2024,Overdue Inspection,Lifting,1
+Site_3,28-07-2024,Unsafe Act,Electrical,1
+Site_3,11-07-2024,Equipment Defect,Lifting,0
+Site_3,18-07-2024,Unsafe Act,Electrical,1
+Site_3,21-08-2024,Training Gap,Electrical,0
+Site_3,21-08-2024,Unsafe Act,Electrical,1
+Site_3,16-08-2024,Equipment Defect,Fire,1
+Site_3,18-08-2024,Equipment Defect,Confined Space,0
+Site_3,14-08-2024,Near Miss,Working at Height,1
+Site_3,05-08-2024,Equipment Defect,Lifting,0
+Site_3,08-08-2024,Overdue Inspection,Working at Height,0
+Site_3,06-09-2024,Overdue Inspection,Fire,0
+Site_3,13-09-2024,Unsafe Act,Lifting,1
+Site_3,17-09-2024,Training Gap,Traffic,0
+Site_3,17-09-2024,Overdue Inspection,Traffic,0
+Site_3,24-09-2024,Equipment Defect,Traffic,1
+Site_3,15-09-2024,Overdue Inspection,Traffic,0
+Site_3,18-10-2024,Training Gap,Fire,0
+Site_3,28-10-2024,Training Gap,Confined Space,1
+Site_3,22-10-2024,Unsafe Act,Electrical,1
+Site_3,10-10-2024,Training Gap,Electrical,0
+Site_3,18-10-2024,Training Gap,Lifting,1
+Site_3,08-11-2024,Training Gap,Electrical,1
+Site_3,01-11-2024,Near Miss,Lifting,0
+Site_3,07-11-2024,Unsafe Act,Working at Height,1
+Site_3,07-11-2024,Training Gap,Traffic,1
+Site_3,14-11-2024,Equipment Defect,Lifting,1
+Site_3,10-11-2024,Unsafe Act,Fire,1
+Site_3,07-11-2024,Training Gap,Confined Space,1
+Site_3,15-11-2024,Unsafe Act,Lifting,1
+Site_3,16-11-2024,Training Gap,Electrical,1
+Site_3,07-12-2024,Equipment Defect,Traffic,0
+Site_3,19-12-2024,Unsafe Act,Working at Height,1
+Site_3,18-12-2024,Near Miss,Confined Space,1
+Site_3,20-12-2024,Training Gap,Working at Height,1
+Site_3,23-12-2024,Overdue Inspection,Lifting,1
+Site_3,19-12-2024,Overdue Inspection,Fire,1
+Site_3,15-12-2024,Near Miss,Lifting,1
+Site_3,22-12-2024,Overdue Inspection,Confined Space,1
+Site_3,11-12-2024,Unsafe Act,Fire,1
+Site_3,11-12-2024,Overdue Inspection,Fire,1
+Site_3,02-12-2024,Near Miss,Lifting,1
+Site_4,02-01-2023,Training Gap,Confined Space,1
+Site_4,01-01-2023,Training Gap,Confined Space,1
+Site_4,27-01-2023,Near Miss,Electrical,1
+Site_4,08-01-2023,Equipment Defect,Working at Height,1
+Site_4,25-01-2023,Unsafe Act,Lifting,0
+Site_4,23-01-2023,Overdue Inspection,Lifting,1
+Site_4,21-01-2023,Training Gap,Lifting,1
+Site_4,28-01-2023,Unsafe Act,Traffic,0
+Site_4,16-01-2023,Overdue Inspection,Electrical,1
+Site_4,06-01-2023,Equipment Defect,Electrical,0
+Site_4,02-01-2023,Training Gap,Working at Height,1
+Site_4,14-01-2023,Training Gap,Traffic,0
+Site_4,09-01-2023,Near Miss,Fire,0
+Site_4,13-01-2023,Equipment Defect,Lifting,1
+Site_4,06-02-2023,Overdue Inspection,Working at Height,1
+Site_4,20-02-2023,Near Miss,Traffic,1
+Site_4,09-02-2023,Near Miss,Working at Height,1
+Site_4,12-02-2023,Unsafe Act,Working at Height,0
+Site_4,25-02-2023,Overdue Inspection,Traffic,1
+Site_4,07-02-2023,Equipment Defect,Lifting,0
+Site_4,24-02-2023,Near Miss,Traffic,1
+Site_4,12-02-2023,Overdue Inspection,Confined Space,1
+Site_4,06-02-2023,Overdue Inspection,Fire,1
+Site_4,07-02-2023,Equipment Defect,Electrical,1
+Site_4,26-02-2023,Equipment Defect,Electrical,0
+Site_4,07-02-2023,Overdue Inspection,Lifting,1
+Site_4,26-02-2023,Near Miss,Working at Height,1
+Site_4,13-02-2023,Training Gap,Working at Height,1
+Site_4,02-03-2023,Equipment Defect,Confined Space,0
+Site_4,28-03-2023,Overdue Inspection,Working at Height,1
+Site_4,12-03-2023,Equipment Defect,Working at Height,0
+Site_4,16-03-2023,Overdue Inspection,Working at Height,0
+Site_4,21-03-2023,Equipment Defect,Confined Space,1
+Site_4,05-04-2023,Equipment Defect,Fire,1
+Site_4,19-04-2023,Overdue Inspection,Traffic,1
+Site_4,13-04-2023,Equipment Defect,Lifting,1
+Site_4,08-04-2023,Near Miss,Fire,1
+Site_4,14-04-2023,Near Miss,Lifting,1
+Site_4,14-04-2023,Overdue Inspection,Fire,1
+Site_4,17-04-2023,Overdue Inspection,Traffic,0
+Site_4,20-04-2023,Near Miss,Electrical,1
+Site_4,08-04-2023,Equipment Defect,Confined Space,1
+Site_4,26-04-2023,Training Gap,Fire,1
+Site_4,15-05-2023,Near Miss,Lifting,1
+Site_4,25-05-2023,Unsafe Act,Traffic,1
+Site_4,11-05-2023,Training Gap,Electrical,0
+Site_4,24-05-2023,Near Miss,Traffic,1
+Site_4,16-05-2023,Near Miss,Traffic,1
+Site_4,11-06-2023,Unsafe Act,Working at Height,1
+Site_4,28-06-2023,Overdue Inspection,Fire,1
+Site_4,09-06-2023,Unsafe Act,Electrical,1
+Site_4,22-06-2023,Overdue Inspection,Fire,0
+Site_4,07-06-2023,Equipment Defect,Lifting,1
+Site_4,22-06-2023,Near Miss,Electrical,1
+Site_4,02-06-2023,Unsafe Act,Lifting,1
+Site_4,23-06-2023,Near Miss,Confined Space,1
+Site_4,06-06-2023,Training Gap,Lifting,1
+Site_4,12-06-2023,Near Miss,Electrical,0
+Site_4,18-07-2023,Equipment Defect,Fire,1
+Site_4,27-07-2023,Near Miss,Fire,1
+Site_4,10-07-2023,Overdue Inspection,Traffic,1
+Site_4,09-07-2023,Unsafe Act,Fire,1
+Site_4,08-07-2023,Training Gap,Confined Space,1
+Site_4,03-07-2023,Unsafe Act,Confined Space,1
+Site_4,19-07-2023,Unsafe Act,Fire,1
+Site_4,07-07-2023,Near Miss,Working at Height,1
+Site_4,07-08-2023,Near Miss,Working at Height,1
+Site_4,05-08-2023,Training Gap,Working at Height,0
+Site_4,10-08-2023,Near Miss,Confined Space,0
+Site_4,01-08-2023,Unsafe Act,Electrical,0
+Site_4,03-08-2023,Training Gap,Fire,1
+Site_4,13-08-2023,Overdue Inspection,Lifting,1
+Site_4,24-08-2023,Near Miss,Fire,0
+Site_4,11-08-2023,Equipment Defect,Traffic,1
+Site_4,02-08-2023,Near Miss,Electrical,1
+Site_4,04-08-2023,Overdue Inspection,Confined Space,1
+Site_4,16-08-2023,Equipment Defect,Confined Space,1
+Site_4,12-08-2023,Training Gap,Electrical,0
+Site_4,08-08-2023,Equipment Defect,Confined Space,1
+Site_4,11-08-2023,Equipment Defect,Lifting,0
+Site_4,19-09-2023,Overdue Inspection,Confined Space,0
+Site_4,02-09-2023,Overdue Inspection,Fire,0
+Site_4,17-09-2023,Near Miss,Confined Space,0
+Site_4,07-09-2023,Near Miss,Working at Height,1
+Site_4,01-09-2023,Overdue Inspection,Traffic,0
+Site_4,28-09-2023,Overdue Inspection,Working at Height,0
+Site_4,05-09-2023,Training Gap,Working at Height,0
+Site_4,18-09-2023,Near Miss,Traffic,0
+Site_4,17-09-2023,Equipment Defect,Fire,1
+Site_4,21-09-2023,Near Miss,Traffic,1
+Site_4,02-09-2023,Equipment Defect,Fire,1
+Site_4,21-10-2023,Equipment Defect,Traffic,1
+Site_4,25-10-2023,Unsafe Act,Fire,1
+Site_4,24-10-2023,Training Gap,Working at Height,0
+Site_4,16-10-2023,Training Gap,Confined Space,1
+Site_4,24-10-2023,Overdue Inspection,Working at Height,1
+Site_4,02-10-2023,Training Gap,Lifting,1
+Site_4,14-10-2023,Near Miss,Electrical,1
+Site_4,05-10-2023,Unsafe Act,Confined Space,1
+Site_4,03-11-2023,Overdue Inspection,Working at Height,1
+Site_4,16-11-2023,Training Gap,Fire,1
+Site_4,11-11-2023,Near Miss,Working at Height,1
+Site_4,23-11-2023,Training Gap,Electrical,1
+Site_4,02-11-2023,Unsafe Act,Lifting,0
+Site_4,06-11-2023,Training Gap,Fire,0
+Site_4,23-11-2023,Overdue Inspection,Lifting,1
+Site_4,05-11-2023,Near Miss,Traffic,1
+Site_4,09-11-2023,Near Miss,Confined Space,1
+Site_4,08-11-2023,Overdue Inspection,Traffic,1
+Site_4,22-11-2023,Overdue Inspection,Lifting,1
+Site_4,14-11-2023,Training Gap,Lifting,1
+Site_4,18-12-2023,Overdue Inspection,Fire,0
+Site_4,01-12-2023,Equipment Defect,Lifting,1
+Site_4,24-12-2023,Near Miss,Confined Space,0
+Site_4,28-12-2023,Unsafe Act,Traffic,0
+Site_4,11-12-2023,Overdue Inspection,Electrical,1
+Site_4,20-12-2023,Training Gap,Lifting,0
+Site_4,25-12-2023,Unsafe Act,Lifting,0
+Site_4,18-12-2023,Unsafe Act,Fire,1
+Site_4,02-12-2023,Training Gap,Lifting,1
+Site_4,07-12-2023,Unsafe Act,Confined Space,0
+Site_4,02-12-2023,Near Miss,Electrical,0
+Site_4,20-12-2023,Equipment Defect,Confined Space,1
+Site_4,12-12-2023,Training Gap,Lifting,1
+Site_4,01-12-2023,Training Gap,Confined Space,0
+Site_4,13-01-2024,Equipment Defect,Traffic,1
+Site_4,16-01-2024,Near Miss,Working at Height,1
+Site_4,03-01-2024,Overdue Inspection,Confined Space,1
+Site_4,26-01-2024,Unsafe Act,Fire,1
+Site_4,03-01-2024,Training Gap,Lifting,1
+Site_4,14-01-2024,Training Gap,Lifting,1
+Site_4,10-01-2024,Unsafe Act,Electrical,1
+Site_4,26-01-2024,Unsafe Act,Lifting,0
+Site_4,24-01-2024,Training Gap,Electrical,0
+Site_4,02-01-2024,Near Miss,Working at Height,1
+Site_4,21-01-2024,Overdue Inspection,Fire,0
+Site_4,09-02-2024,Near Miss,Traffic,0
+Site_4,10-02-2024,Overdue Inspection,Working at Height,0
+Site_4,16-02-2024,Equipment Defect,Working at Height,1
+Site_4,07-02-2024,Overdue Inspection,Traffic,1
+Site_4,17-02-2024,Unsafe Act,Traffic,0
+Site_4,01-02-2024,Unsafe Act,Traffic,1
+Site_4,28-02-2024,Unsafe Act,Electrical,1
+Site_4,24-02-2024,Training Gap,Confined Space,1
+Site_4,13-03-2024,Unsafe Act,Confined Space,0
+Site_4,02-03-2024,Near Miss,Lifting,0
+Site_4,28-03-2024,Overdue Inspection,Working at Height,1
+Site_4,10-03-2024,Near Miss,Lifting,1
+Site_4,28-03-2024,Overdue Inspection,Working at Height,1
+Site_4,26-03-2024,Near Miss,Fire,1
+Site_4,09-03-2024,Unsafe Act,Working at Height,0
+Site_4,17-03-2024,Near Miss,Electrical,1
+Site_4,05-03-2024,Unsafe Act,Working at Height,1
+Site_4,26-03-2024,Training Gap,Fire,1
+Site_4,08-03-2024,Unsafe Act,Fire,0
+Site_4,28-03-2024,Training Gap,Traffic,0
+Site_4,12-03-2024,Overdue Inspection,Traffic,1
+Site_4,10-04-2024,Unsafe Act,Lifting,1
+Site_4,21-04-2024,Near Miss,Fire,0
+Site_4,20-04-2024,Unsafe Act,Working at Height,1
+Site_4,14-04-2024,Near Miss,Lifting,1
+Site_4,10-04-2024,Training Gap,Working at Height,0
+Site_4,05-04-2024,Near Miss,Fire,1
+Site_4,17-05-2024,Unsafe Act,Confined Space,1
+Site_4,28-05-2024,Unsafe Act,Electrical,1
+Site_4,17-05-2024,Near Miss,Lifting,1
+Site_4,13-05-2024,Overdue Inspection,Lifting,1
+Site_4,17-05-2024,Overdue Inspection,Fire,1
+Site_4,05-06-2024,Near Miss,Fire,1
+Site_4,26-06-2024,Near Miss,Electrical,1
+Site_4,23-06-2024,Training Gap,Lifting,1
+Site_4,10-06-2024,Unsafe Act,Lifting,0
+Site_4,10-06-2024,Training Gap,Working at Height,1
+Site_4,16-06-2024,Unsafe Act,Confined Space,1
+Site_4,10-07-2024,Equipment Defect,Lifting,1
+Site_4,06-07-2024,Overdue Inspection,Electrical,0
+Site_4,20-07-2024,Training Gap,Confined Space,1
+Site_4,18-07-2024,Unsafe Act,Lifting,0
+Site_4,09-07-2024,Overdue Inspection,Lifting,0
+Site_4,06-07-2024,Training Gap,Lifting,1
+Site_4,07-07-2024,Near Miss,Electrical,1
+Site_4,17-07-2024,Equipment Defect,Electrical,1
+Site_4,25-07-2024,Overdue Inspection,Lifting,0
+Site_4,25-07-2024,Overdue Inspection,Lifting,0
+Site_4,04-07-2024,Equipment Defect,Working at Height,0
+Site_4,16-07-2024,Near Miss,Fire,0
+Site_4,13-08-2024,Equipment Defect,Traffic,0
+Site_4,27-08-2024,Near Miss,Lifting,0
+Site_4,22-08-2024,Unsafe Act,Fire,0
+Site_4,01-08-2024,Near Miss,Lifting,0
+Site_4,03-08-2024,Unsafe Act,Electrical,1
+Site_4,12-08-2024,Equipment Defect,Working at Height,0
+Site_4,02-08-2024,Overdue Inspection,Confined Space,1
+Site_4,18-08-2024,Training Gap,Traffic,1
+Site_4,22-08-2024,Unsafe Act,Lifting,1
+Site_4,18-08-2024,Near Miss,Confined Space,0
+Site_4,28-08-2024,Overdue Inspection,Electrical,1
+Site_4,22-08-2024,Near Miss,Fire,1
+Site_4,19-08-2024,Near Miss,Traffic,1
+Site_4,11-09-2024,Training Gap,Electrical,1
+Site_4,14-09-2024,Overdue Inspection,Fire,1
+Site_4,27-09-2024,Training Gap,Traffic,1
+Site_4,12-09-2024,Overdue Inspection,Confined Space,1
+Site_4,28-09-2024,Training Gap,Electrical,0
+Site_4,09-09-2024,Training Gap,Fire,0
+Site_4,16-09-2024,Unsafe Act,Traffic,1
+Site_4,07-09-2024,Training Gap,Lifting,0
+Site_4,19-09-2024,Near Miss,Confined Space,0
+Site_4,02-10-2024,Unsafe Act,Traffic,0
+Site_4,26-10-2024,Near Miss,Working at Height,1
+Site_4,16-10-2024,Training Gap,Working at Height,1
+Site_4,13-10-2024,Overdue Inspection,Lifting,0
+Site_4,11-10-2024,Training Gap,Electrical,1
+Site_4,20-10-2024,Overdue Inspection,Confined Space,0
+Site_4,11-10-2024,Near Miss,Electrical,0
+Site_4,27-10-2024,Training Gap,Lifting,0
+Site_4,23-10-2024,Near Miss,Confined Space,1
+Site_4,15-11-2024,Training Gap,Lifting,1
+Site_4,06-11-2024,Near Miss,Traffic,0
+Site_4,25-11-2024,Training Gap,Traffic,0
+Site_4,19-11-2024,Unsafe Act,Traffic,1
+Site_4,08-11-2024,Near Miss,Traffic,0
+Site_4,25-11-2024,Equipment Defect,Confined Space,1
+Site_4,16-11-2024,Equipment Defect,Fire,1
+Site_4,01-11-2024,Overdue Inspection,Traffic,0
+Site_4,04-11-2024,Unsafe Act,Working at Height,1
+Site_4,10-11-2024,Near Miss,Working at Height,0
+Site_4,27-11-2024,Overdue Inspection,Working at Height,1
+Site_4,25-12-2024,Equipment Defect,Electrical,1
+Site_4,23-12-2024,Training Gap,Traffic,0
+Site_4,03-12-2024,Near Miss,Lifting,0
+Site_4,26-12-2024,Unsafe Act,Electrical,1
+Site_4,09-12-2024,Equipment Defect,Fire,0
+Site_4,20-12-2024,Near Miss,Traffic,1
+Site_4,18-12-2024,Overdue Inspection,Working at Height,1
+Site_5,13-01-2023,Overdue Inspection,Fire,1
+Site_5,01-01-2023,Training Gap,Electrical,1
+Site_5,10-01-2023,Training Gap,Fire,1
+Site_5,13-01-2023,Training Gap,Electrical,1
+Site_5,18-01-2023,Training Gap,Confined Space,1
+Site_5,25-01-2023,Training Gap,Confined Space,1
+Site_5,09-01-2023,Unsafe Act,Traffic,0
+Site_5,03-01-2023,Training Gap,Working at Height,1
+Site_5,17-01-2023,Near Miss,Electrical,1
+Site_5,05-01-2023,Near Miss,Electrical,1
+Site_5,09-01-2023,Unsafe Act,Working at Height,1
+Site_5,26-02-2023,Unsafe Act,Working at Height,1
+Site_5,26-02-2023,Training Gap,Traffic,1
+Site_5,15-02-2023,Overdue Inspection,Lifting,0
+Site_5,10-02-2023,Overdue Inspection,Working at Height,0
+Site_5,23-02-2023,Training Gap,Traffic,0
+Site_5,01-03-2023,Training Gap,Working at Height,1
+Site_5,17-03-2023,Training Gap,Confined Space,1
+Site_5,28-03-2023,Overdue Inspection,Confined Space,1
+Site_5,27-03-2023,Unsafe Act,Working at Height,1
+Site_5,09-03-2023,Training Gap,Fire,1
+Site_5,12-03-2023,Unsafe Act,Confined Space,1
+Site_5,18-03-2023,Near Miss,Traffic,0
+Site_5,21-03-2023,Training Gap,Lifting,0
+Site_5,15-03-2023,Unsafe Act,Working at Height,0
+Site_5,16-03-2023,Equipment Defect,Fire,1
+Site_5,23-03-2023,Overdue Inspection,Lifting,1
+Site_5,21-03-2023,Training Gap,Confined Space,1
+Site_5,04-03-2023,Near Miss,Lifting,1
+Site_5,23-03-2023,Equipment Defect,Confined Space,1
+Site_5,24-04-2023,Overdue Inspection,Lifting,0
+Site_5,01-04-2023,Near Miss,Working at Height,0
+Site_5,11-04-2023,Unsafe Act,Lifting,1
+Site_5,06-04-2023,Unsafe Act,Electrical,1
+Site_5,09-04-2023,Near Miss,Confined Space,1
+Site_5,03-04-2023,Near Miss,Confined Space,1
+Site_5,20-04-2023,Unsafe Act,Working at Height,1
+Site_5,24-04-2023,Equipment Defect,Confined Space,1
+Site_5,20-04-2023,Overdue Inspection,Working at Height,0
+Site_5,21-04-2023,Unsafe Act,Traffic,1
+Site_5,20-05-2023,Near Miss,Confined Space,1
+Site_5,06-05-2023,Unsafe Act,Lifting,1
+Site_5,23-05-2023,Overdue Inspection,Working at Height,1
+Site_5,21-05-2023,Overdue Inspection,Traffic,1
+Site_5,26-05-2023,Equipment Defect,Confined Space,1
+Site_5,19-05-2023,Overdue Inspection,Confined Space,1
+Site_5,19-05-2023,Unsafe Act,Confined Space,1
+Site_5,24-05-2023,Unsafe Act,Fire,1
+Site_5,17-05-2023,Training Gap,Fire,0
+Site_5,27-05-2023,Equipment Defect,Fire,0
+Site_5,15-06-2023,Unsafe Act,Working at Height,0
+Site_5,06-06-2023,Unsafe Act,Electrical,0
+Site_5,18-06-2023,Near Miss,Confined Space,1
+Site_5,03-06-2023,Training Gap,Working at Height,0
+Site_5,15-06-2023,Unsafe Act,Electrical,1
+Site_5,26-06-2023,Unsafe Act,Traffic,0
+Site_5,09-06-2023,Overdue Inspection,Traffic,1
+Site_5,19-07-2023,Training Gap,Lifting,1
+Site_5,02-07-2023,Near Miss,Confined Space,1
+Site_5,06-07-2023,Near Miss,Fire,0
+Site_5,05-07-2023,Near Miss,Working at Height,1
+Site_5,27-07-2023,Near Miss,Traffic,1
+Site_5,28-07-2023,Equipment Defect,Lifting,1
+Site_5,24-07-2023,Equipment Defect,Working at Height,1
+Site_5,17-07-2023,Unsafe Act,Electrical,0
+Site_5,07-07-2023,Training Gap,Lifting,1
+Site_5,28-07-2023,Training Gap,Working at Height,1
+Site_5,23-07-2023,Unsafe Act,Working at Height,1
+Site_5,14-08-2023,Training Gap,Lifting,1
+Site_5,05-08-2023,Overdue Inspection,Lifting,0
+Site_5,04-08-2023,Equipment Defect,Working at Height,1
+Site_5,18-08-2023,Overdue Inspection,Lifting,1
+Site_5,17-08-2023,Training Gap,Lifting,1
+Site_5,13-08-2023,Near Miss,Electrical,0
+Site_5,01-08-2023,Equipment Defect,Traffic,1
+Site_5,22-08-2023,Equipment Defect,Electrical,1
+Site_5,14-08-2023,Unsafe Act,Confined Space,0
+Site_5,02-08-2023,Unsafe Act,Lifting,1
+Site_5,21-08-2023,Training Gap,Confined Space,1
+Site_5,15-08-2023,Near Miss,Traffic,0
+Site_5,05-09-2023,Near Miss,Traffic,1
+Site_5,16-09-2023,Near Miss,Working at Height,0
+Site_5,24-09-2023,Near Miss,Working at Height,1
+Site_5,10-09-2023,Unsafe Act,Electrical,0
+Site_5,28-09-2023,Overdue Inspection,Confined Space,1
+Site_5,24-10-2023,Near Miss,Fire,0
+Site_5,17-10-2023,Near Miss,Fire,0
+Site_5,18-10-2023,Overdue Inspection,Electrical,0
+Site_5,04-10-2023,Near Miss,Lifting,0
+Site_5,10-10-2023,Near Miss,Electrical,1
+Site_5,06-10-2023,Equipment Defect,Traffic,1
+Site_5,02-10-2023,Near Miss,Working at Height,0
+Site_5,17-10-2023,Near Miss,Fire,1
+Site_5,19-10-2023,Overdue Inspection,Traffic,0
+Site_5,26-10-2023,Overdue Inspection,Fire,1
+Site_5,09-10-2023,Overdue Inspection,Confined Space,0
+Site_5,14-10-2023,Equipment Defect,Lifting,1
+Site_5,04-10-2023,Overdue Inspection,Fire,1
+Site_5,04-11-2023,Near Miss,Confined Space,0
+Site_5,03-11-2023,Near Miss,Traffic,1
+Site_5,11-11-2023,Overdue Inspection,Electrical,0
+Site_5,17-11-2023,Overdue Inspection,Fire,0
+Site_5,21-11-2023,Unsafe Act,Working at Height,1
+Site_5,26-11-2023,Near Miss,Confined Space,1
+Site_5,23-11-2023,Unsafe Act,Fire,1
+Site_5,04-11-2023,Overdue Inspection,Confined Space,0
+Site_5,06-12-2023,Equipment Defect,Confined Space,1
+Site_5,11-12-2023,Equipment Defect,Electrical,1
+Site_5,12-12-2023,Overdue Inspection,Traffic,1
+Site_5,25-12-2023,Near Miss,Electrical,1
+Site_5,13-12-2023,Overdue Inspection,Working at Height,1
+Site_5,22-12-2023,Unsafe Act,Confined Space,1
+Site_5,18-12-2023,Unsafe Act,Electrical,0
+Site_5,14-12-2023,Overdue Inspection,Working at Height,0
+Site_5,07-12-2023,Equipment Defect,Traffic,1
+Site_5,14-12-2023,Training Gap,Confined Space,0
+Site_5,19-12-2023,Near Miss,Electrical,0
+Site_5,11-12-2023,Near Miss,Working at Height,0
+Site_5,22-01-2024,Equipment Defect,Electrical,0
+Site_5,04-01-2024,Overdue Inspection,Lifting,0
+Site_5,25-01-2024,Near Miss,Lifting,1
+Site_5,13-01-2024,Training Gap,Working at Height,1
+Site_5,21-01-2024,Training Gap,Lifting,1
+Site_5,03-01-2024,Equipment Defect,Working at Height,0
+Site_5,10-01-2024,Equipment Defect,Fire,1
+Site_5,21-01-2024,Training Gap,Electrical,1
+Site_5,15-01-2024,Near Miss,Fire,0
+Site_5,15-01-2024,Unsafe Act,Lifting,0
+Site_5,21-01-2024,Unsafe Act,Electrical,0
+Site_5,03-02-2024,Equipment Defect,Electrical,0
+Site_5,01-02-2024,Training Gap,Confined Space,1
+Site_5,26-02-2024,Training Gap,Working at Height,0
+Site_5,27-02-2024,Near Miss,Traffic,1
+Site_5,23-02-2024,Equipment Defect,Working at Height,0
+Site_5,21-02-2024,Equipment Defect,Electrical,0
+Site_5,26-02-2024,Near Miss,Lifting,0
+Site_5,11-03-2024,Near Miss,Confined Space,1
+Site_5,28-03-2024,Overdue Inspection,Working at Height,1
+Site_5,22-03-2024,Overdue Inspection,Traffic,1
+Site_5,14-03-2024,Near Miss,Working at Height,0
+Site_5,12-03-2024,Near Miss,Confined Space,1
+Site_5,12-03-2024,Overdue Inspection,Traffic,1
+Site_5,01-03-2024,Equipment Defect,Confined Space,0
+Site_5,16-03-2024,Near Miss,Traffic,1
+Site_5,20-03-2024,Unsafe Act,Lifting,1
+Site_5,13-03-2024,Overdue Inspection,Electrical,0
+Site_5,02-03-2024,Near Miss,Fire,0
+Site_5,13-03-2024,Equipment Defect,Working at Height,1
+Site_5,05-04-2024,Overdue Inspection,Confined Space,1
+Site_5,24-04-2024,Equipment Defect,Confined Space,0
+Site_5,28-04-2024,Unsafe Act,Confined Space,0
+Site_5,05-04-2024,Near Miss,Fire,1
+Site_5,15-04-2024,Training Gap,Fire,1
+Site_5,01-04-2024,Near Miss,Confined Space,1
+Site_5,26-04-2024,Unsafe Act,Working at Height,1
+Site_5,22-04-2024,Unsafe Act,Working at Height,1
+Site_5,20-04-2024,Equipment Defect,Confined Space,0
+Site_5,26-04-2024,Unsafe Act,Traffic,0
+Site_5,10-04-2024,Training Gap,Working at Height,1
+Site_5,03-04-2024,Training Gap,Electrical,1
+Site_5,19-05-2024,Unsafe Act,Traffic,1
+Site_5,02-05-2024,Near Miss,Lifting,1
+Site_5,13-05-2024,Unsafe Act,Confined Space,0
+Site_5,15-05-2024,Overdue Inspection,Working at Height,1
+Site_5,21-05-2024,Training Gap,Lifting,1
+Site_5,25-05-2024,Near Miss,Working at Height,0
+Site_5,14-05-2024,Training Gap,Lifting,1
+Site_5,06-05-2024,Near Miss,Fire,0
+Site_5,04-05-2024,Training Gap,Electrical,0
+Site_5,18-05-2024,Unsafe Act,Fire,1
+Site_5,17-05-2024,Equipment Defect,Confined Space,1
+Site_5,27-05-2024,Equipment Defect,Fire,1
+Site_5,26-05-2024,Overdue Inspection,Confined Space,0
+Site_5,01-05-2024,Equipment Defect,Fire,0
+Site_5,25-06-2024,Training Gap,Traffic,0
+Site_5,20-06-2024,Training Gap,Traffic,1
+Site_5,16-06-2024,Training Gap,Electrical,1
+Site_5,11-06-2024,Overdue Inspection,Fire,1
+Site_5,19-06-2024,Equipment Defect,Traffic,0
+Site_5,09-06-2024,Overdue Inspection,Working at Height,1
+Site_5,13-06-2024,Unsafe Act,Confined Space,1
+Site_5,01-06-2024,Training Gap,Traffic,1
+Site_5,05-06-2024,Overdue Inspection,Lifting,1
+Site_5,01-06-2024,Overdue Inspection,Traffic,0
+Site_5,03-06-2024,Unsafe Act,Working at Height,1
+Site_5,23-06-2024,Overdue Inspection,Lifting,1
+Site_5,15-07-2024,Unsafe Act,Confined Space,1
+Site_5,16-07-2024,Near Miss,Traffic,0
+Site_5,16-07-2024,Near Miss,Traffic,1
+Site_5,16-07-2024,Training Gap,Confined Space,0
+Site_5,17-07-2024,Equipment Defect,Electrical,1
+Site_5,24-08-2024,Equipment Defect,Fire,0
+Site_5,03-08-2024,Near Miss,Working at Height,1
+Site_5,24-08-2024,Training Gap,Working at Height,1
+Site_5,18-08-2024,Equipment Defect,Electrical,1
+Site_5,17-08-2024,Unsafe Act,Traffic,1
+Site_5,14-08-2024,Overdue Inspection,Traffic,0
+Site_5,23-08-2024,Overdue Inspection,Traffic,1
+Site_5,13-08-2024,Near Miss,Lifting,1
+Site_5,05-08-2024,Equipment Defect,Traffic,1
+Site_5,23-08-2024,Training Gap,Working at Height,0
+Site_5,02-08-2024,Unsafe Act,Confined Space,1
+Site_5,11-08-2024,Equipment Defect,Electrical,1
+Site_5,21-09-2024,Equipment Defect,Confined Space,0
+Site_5,07-09-2024,Equipment Defect,Confined Space,1
+Site_5,09-09-2024,Near Miss,Electrical,1
+Site_5,02-09-2024,Unsafe Act,Confined Space,0
+Site_5,13-09-2024,Equipment Defect,Traffic,1
+Site_5,18-09-2024,Training Gap,Lifting,1
+Site_5,01-09-2024,Equipment Defect,Confined Space,0
+Site_5,23-09-2024,Overdue Inspection,Electrical,1
+Site_5,15-10-2024,Overdue Inspection,Confined Space,1
+Site_5,18-10-2024,Overdue Inspection,Electrical,0
+Site_5,06-10-2024,Near Miss,Confined Space,0
+Site_5,25-10-2024,Overdue Inspection,Electrical,1
+Site_5,15-10-2024,Near Miss,Working at Height,1
+Site_5,13-10-2024,Unsafe Act,Fire,0
+Site_5,13-10-2024,Near Miss,Confined Space,1
+Site_5,14-11-2024,Training Gap,Fire,0
+Site_5,22-11-2024,Training Gap,Traffic,1
+Site_5,09-11-2024,Equipment Defect,Confined Space,1
+Site_5,28-11-2024,Unsafe Act,Confined Space,0
+Site_5,06-11-2024,Unsafe Act,Lifting,1
+Site_5,13-11-2024,Overdue Inspection,Lifting,1
+Site_5,01-11-2024,Equipment Defect,Lifting,0
+Site_5,16-11-2024,Overdue Inspection,Working at Height,1
+Site_5,11-11-2024,Training Gap,Traffic,0
+Site_5,08-11-2024,Near Miss,Lifting,0
+Site_5,06-11-2024,Equipment Defect,Confined Space,1
+Site_5,28-12-2024,Training Gap,Confined Space,0
+Site_5,24-12-2024,Overdue Inspection,Lifting,1
+Site_5,25-12-2024,Training Gap,Fire,0
+Site_5,10-12-2024,Near Miss,Fire,0
+Site_5,09-12-2024,Training Gap,Working at Height,1
+Site_5,06-12-2024,Near Miss,Lifting,1
+Site_5,22-12-2024,Near Miss,Confined Space,1
+Site_6,20-01-2023,Equipment Defect,Electrical,1
+Site_6,25-01-2023,Near Miss,Lifting,0
+Site_6,23-01-2023,Overdue Inspection,Working at Height,1
+Site_6,23-01-2023,Equipment Defect,Traffic,0
+Site_6,16-01-2023,Equipment Defect,Lifting,0
+Site_6,10-01-2023,Overdue Inspection,Confined Space,1
+Site_6,13-02-2023,Equipment Defect,Lifting,1
+Site_6,08-02-2023,Training Gap,Working at Height,1
+Site_6,15-02-2023,Overdue Inspection,Traffic,1
+Site_6,21-02-2023,Near Miss,Electrical,1
+Site_6,28-02-2023,Near Miss,Fire,1
+Site_6,27-02-2023,Training Gap,Working at Height,0
+Site_6,06-02-2023,Near Miss,Fire,0
+Site_6,16-03-2023,Equipment Defect,Working at Height,1
+Site_6,15-03-2023,Training Gap,Confined Space,0
+Site_6,28-03-2023,Training Gap,Traffic,1
+Site_6,27-03-2023,Overdue Inspection,Lifting,0
+Site_6,17-03-2023,Overdue Inspection,Fire,1
+Site_6,24-04-2023,Equipment Defect,Electrical,0
+Site_6,01-04-2023,Equipment Defect,Electrical,1
+Site_6,18-04-2023,Near Miss,Lifting,1
+Site_6,10-04-2023,Equipment Defect,Electrical,1
+Site_6,03-04-2023,Overdue Inspection,Confined Space,1
+Site_6,04-04-2023,Near Miss,Fire,1
+Site_6,04-04-2023,Equipment Defect,Working at Height,0
+Site_6,22-04-2023,Near Miss,Traffic,1
+Site_6,03-04-2023,Unsafe Act,Confined Space,0
+Site_6,02-04-2023,Equipment Defect,Electrical,1
+Site_6,18-04-2023,Equipment Defect,Fire,0
+Site_6,10-04-2023,Near Miss,Fire,0
+Site_6,11-04-2023,Equipment Defect,Lifting,1
+Site_6,13-05-2023,Near Miss,Electrical,0
+Site_6,26-05-2023,Unsafe Act,Confined Space,1
+Site_6,25-05-2023,Training Gap,Fire,0
+Site_6,18-05-2023,Training Gap,Working at Height,0
+Site_6,08-05-2023,Overdue Inspection,Working at Height,0
+Site_6,17-05-2023,Unsafe Act,Traffic,0
+Site_6,16-05-2023,Training Gap,Traffic,1
+Site_6,20-05-2023,Unsafe Act,Electrical,0
+Site_6,24-05-2023,Training Gap,Electrical,0
+Site_6,22-05-2023,Overdue Inspection,Electrical,1
+Site_6,05-05-2023,Near Miss,Working at Height,0
+Site_6,20-06-2023,Equipment Defect,Traffic,1
+Site_6,07-06-2023,Equipment Defect,Traffic,1
+Site_6,15-06-2023,Equipment Defect,Fire,1
+Site_6,01-06-2023,Overdue Inspection,Electrical,0
+Site_6,13-06-2023,Training Gap,Working at Height,1
+Site_6,24-06-2023,Near Miss,Fire,1
+Site_6,11-06-2023,Overdue Inspection,Electrical,1
+Site_6,01-07-2023,Near Miss,Working at Height,1
+Site_6,23-07-2023,Equipment Defect,Electrical,1
+Site_6,06-07-2023,Near Miss,Fire,1
+Site_6,22-07-2023,Training Gap,Electrical,0
+Site_6,03-07-2023,Near Miss,Lifting,1
+Site_6,15-07-2023,Near Miss,Fire,1
+Site_6,05-07-2023,Equipment Defect,Fire,0
+Site_6,06-07-2023,Near Miss,Electrical,1
+Site_6,06-07-2023,Unsafe Act,Traffic,1
+Site_6,17-07-2023,Near Miss,Working at Height,1
+Site_6,13-07-2023,Training Gap,Traffic,1
+Site_6,02-08-2023,Training Gap,Electrical,0
+Site_6,15-08-2023,Overdue Inspection,Traffic,1
+Site_6,02-08-2023,Training Gap,Traffic,0
+Site_6,07-08-2023,Training Gap,Confined Space,0
+Site_6,07-08-2023,Training Gap,Confined Space,0
+Site_6,23-08-2023,Equipment Defect,Traffic,0
+Site_6,26-08-2023,Overdue Inspection,Lifting,0
+Site_6,21-09-2023,Overdue Inspection,Electrical,0
+Site_6,07-09-2023,Equipment Defect,Working at Height,1
+Site_6,21-09-2023,Near Miss,Lifting,0
+Site_6,22-09-2023,Equipment Defect,Confined Space,1
+Site_6,27-09-2023,Training Gap,Lifting,0
+Site_6,03-09-2023,Equipment Defect,Traffic,1
+Site_6,09-09-2023,Equipment Defect,Fire,1
+Site_6,09-10-2023,Unsafe Act,Lifting,1
+Site_6,19-10-2023,Training Gap,Working at Height,1
+Site_6,25-10-2023,Unsafe Act,Lifting,0
+Site_6,17-10-2023,Unsafe Act,Working at Height,1
+Site_6,20-10-2023,Training Gap,Confined Space,0
+Site_6,27-10-2023,Unsafe Act,Working at Height,1
+Site_6,13-11-2023,Training Gap,Electrical,1
+Site_6,23-11-2023,Unsafe Act,Traffic,1
+Site_6,10-11-2023,Training Gap,Confined Space,0
+Site_6,23-11-2023,Overdue Inspection,Fire,1
+Site_6,09-11-2023,Training Gap,Electrical,1
+Site_6,20-12-2023,Equipment Defect,Confined Space,1
+Site_6,06-12-2023,Overdue Inspection,Fire,1
+Site_6,10-12-2023,Near Miss,Confined Space,1
+Site_6,21-12-2023,Overdue Inspection,Lifting,0
+Site_6,06-12-2023,Unsafe Act,Electrical,1
+Site_6,17-12-2023,Near Miss,Lifting,0
+Site_6,15-12-2023,Overdue Inspection,Fire,1
+Site_6,05-12-2023,Overdue Inspection,Working at Height,1
+Site_6,27-12-2023,Near Miss,Electrical,0
+Site_6,19-01-2024,Training Gap,Confined Space,1
+Site_6,28-01-2024,Training Gap,Fire,1
+Site_6,15-01-2024,Overdue Inspection,Confined Space,1
+Site_6,09-01-2024,Unsafe Act,Electrical,0
+Site_6,16-01-2024,Near Miss,Fire,1
+Site_6,11-02-2024,Unsafe Act,Working at Height,1
+Site_6,23-02-2024,Near Miss,Traffic,1
+Site_6,28-02-2024,Unsafe Act,Lifting,1
+Site_6,23-02-2024,Overdue Inspection,Working at Height,1
+Site_6,18-02-2024,Training Gap,Working at Height,1
+Site_6,16-02-2024,Overdue Inspection,Working at Height,1
+Site_6,10-03-2024,Training Gap,Traffic,1
+Site_6,16-03-2024,Training Gap,Traffic,1
+Site_6,26-03-2024,Overdue Inspection,Confined Space,1
+Site_6,10-03-2024,Equipment Defect,Fire,1
+Site_6,01-03-2024,Training Gap,Electrical,1
+Site_6,12-03-2024,Near Miss,Electrical,1
+Site_6,07-03-2024,Unsafe Act,Electrical,1
+Site_6,04-03-2024,Unsafe Act,Lifting,1
+Site_6,14-03-2024,Unsafe Act,Traffic,1
+Site_6,17-03-2024,Training Gap,Electrical,1
+Site_6,28-04-2024,Overdue Inspection,Traffic,1
+Site_6,18-04-2024,Equipment Defect,Confined Space,0
+Site_6,09-04-2024,Training Gap,Working at Height,0
+Site_6,13-04-2024,Overdue Inspection,Lifting,1
+Site_6,04-04-2024,Overdue Inspection,Lifting,1
+Site_6,02-04-2024,Equipment Defect,Traffic,1
+Site_6,22-04-2024,Equipment Defect,Electrical,1
+Site_6,09-04-2024,Equipment Defect,Traffic,1
+Site_6,16-04-2024,Unsafe Act,Confined Space,1
+Site_6,19-04-2024,Unsafe Act,Traffic,1
+Site_6,05-04-2024,Unsafe Act,Traffic,0
+Site_6,24-04-2024,Overdue Inspection,Working at Height,0
+Site_6,18-04-2024,Equipment Defect,Fire,0
+Site_6,19-05-2024,Training Gap,Electrical,1
+Site_6,04-05-2024,Overdue Inspection,Traffic,1
+Site_6,21-05-2024,Overdue Inspection,Lifting,1
+Site_6,17-05-2024,Near Miss,Working at Height,1
+Site_6,07-05-2024,Overdue Inspection,Traffic,1
+Site_6,27-05-2024,Near Miss,Fire,1
+Site_6,26-05-2024,Overdue Inspection,Fire,1
+Site_6,01-05-2024,Near Miss,Electrical,0
+Site_6,24-05-2024,Near Miss,Working at Height,0
+Site_6,21-05-2024,Unsafe Act,Fire,0
+Site_6,07-05-2024,Near Miss,Confined Space,0
+Site_6,28-05-2024,Unsafe Act,Fire,0
+Site_6,05-06-2024,Unsafe Act,Traffic,0
+Site_6,22-06-2024,Equipment Defect,Confined Space,1
+Site_6,16-06-2024,Overdue Inspection,Traffic,0
+Site_6,01-06-2024,Unsafe Act,Confined Space,1
+Site_6,05-06-2024,Unsafe Act,Traffic,1
+Site_6,01-06-2024,Near Miss,Lifting,1
+Site_6,07-07-2024,Equipment Defect,Confined Space,1
+Site_6,17-07-2024,Training Gap,Lifting,1
+Site_6,26-07-2024,Training Gap,Confined Space,1
+Site_6,26-07-2024,Equipment Defect,Traffic,0
+Site_6,13-07-2024,Overdue Inspection,Working at Height,0
+Site_6,25-07-2024,Unsafe Act,Electrical,0
+Site_6,22-07-2024,Overdue Inspection,Traffic,0
+Site_6,24-07-2024,Equipment Defect,Working at Height,0
+Site_6,27-08-2024,Equipment Defect,Traffic,1
+Site_6,18-08-2024,Overdue Inspection,Working at Height,0
+Site_6,24-08-2024,Unsafe Act,Confined Space,1
+Site_6,15-08-2024,Equipment Defect,Electrical,0
+Site_6,05-08-2024,Overdue Inspection,Electrical,1
+Site_6,28-08-2024,Training Gap,Fire,1
+Site_6,26-08-2024,Training Gap,Fire,1
+Site_6,26-08-2024,Near Miss,Working at Height,0
+Site_6,21-08-2024,Overdue Inspection,Lifting,1
+Site_6,10-09-2024,Training Gap,Fire,1
+Site_6,09-09-2024,Training Gap,Traffic,1
+Site_6,11-09-2024,Equipment Defect,Lifting,1
+Site_6,04-09-2024,Unsafe Act,Electrical,0
+Site_6,17-09-2024,Near Miss,Confined Space,0
+Site_6,13-09-2024,Near Miss,Electrical,0
+Site_6,18-09-2024,Overdue Inspection,Electrical,0
+Site_6,10-10-2024,Equipment Defect,Fire,1
+Site_6,10-10-2024,Training Gap,Lifting,1
+Site_6,24-10-2024,Equipment Defect,Confined Space,1
+Site_6,12-10-2024,Unsafe Act,Electrical,1
+Site_6,22-10-2024,Unsafe Act,Lifting,1
+Site_6,07-10-2024,Unsafe Act,Working at Height,1
+Site_6,22-10-2024,Equipment Defect,Fire,1
+Site_6,22-10-2024,Overdue Inspection,Electrical,1
+Site_6,19-10-2024,Overdue Inspection,Lifting,1
+Site_6,26-10-2024,Equipment Defect,Lifting,1
+Site_6,26-10-2024,Training Gap,Electrical,1
+Site_6,27-10-2024,Unsafe Act,Fire,0
+Site_6,20-10-2024,Near Miss,Traffic,0
+Site_6,09-10-2024,Equipment Defect,Traffic,0
+Site_6,16-11-2024,Training Gap,Confined Space,1
+Site_6,07-11-2024,Equipment Defect,Traffic,0
+Site_6,10-11-2024,Unsafe Act,Confined Space,1
+Site_6,08-11-2024,Overdue Inspection,Working at Height,1
+Site_6,25-11-2024,Unsafe Act,Electrical,0
+Site_6,13-11-2024,Overdue Inspection,Lifting,1
+Site_6,16-11-2024,Training Gap,Lifting,1
+Site_6,14-11-2024,Overdue Inspection,Fire,1
+Site_6,17-11-2024,Training Gap,Traffic,0
+Site_6,21-12-2024,Equipment Defect,Traffic,1
+Site_6,25-12-2024,Near Miss,Fire,0
+Site_6,05-12-2024,Equipment Defect,Fire,1
+Site_6,06-12-2024,Near Miss,Fire,1
+Site_6,07-12-2024,Overdue Inspection,Working at Height,1
+Site_6,25-12-2024,Unsafe Act,Electrical,1
+Site_6,02-12-2024,Unsafe Act,Electrical,0
+Site_6,03-12-2024,Overdue Inspection,Lifting,0
+Site_6,24-12-2024,Overdue Inspection,Fire,1
+Site_6,28-12-2024,Training Gap,Fire,0
+Site_6,25-12-2024,Training Gap,Electrical,1
+Site_6,13-12-2024,Overdue Inspection,Electrical,1
+Site_6,09-12-2024,Overdue Inspection,Fire,1
+Site_7,16-01-2023,Equipment Defect,Confined Space,0
+Site_7,23-01-2023,Equipment Defect,Confined Space,1
+Site_7,07-01-2023,Equipment Defect,Fire,1
+Site_7,05-01-2023,Equipment Defect,Lifting,1
+Site_7,06-01-2023,Overdue Inspection,Working at Height,0
+Site_7,12-01-2023,Overdue Inspection,Electrical,0
+Site_7,20-01-2023,Training Gap,Electrical,1
+Site_7,03-01-2023,Equipment Defect,Fire,0
+Site_7,26-01-2023,Overdue Inspection,Lifting,0
+Site_7,19-01-2023,Overdue Inspection,Confined Space,0
+Site_7,16-01-2023,Near Miss,Confined Space,0
+Site_7,11-01-2023,Equipment Defect,Working at Height,1
+Site_7,28-02-2023,Equipment Defect,Electrical,0
+Site_7,27-02-2023,Training Gap,Traffic,1
+Site_7,13-02-2023,Near Miss,Fire,1
+Site_7,12-02-2023,Near Miss,Traffic,1
+Site_7,16-02-2023,Near Miss,Lifting,1
+Site_7,24-02-2023,Near Miss,Electrical,1
+Site_7,09-02-2023,Near Miss,Lifting,1
+Site_7,01-02-2023,Equipment Defect,Confined Space,1
+Site_7,17-02-2023,Overdue Inspection,Confined Space,0
+Site_7,07-02-2023,Overdue Inspection,Electrical,0
+Site_7,01-02-2023,Training Gap,Lifting,0
+Site_7,20-02-2023,Equipment Defect,Electrical,1
+Site_7,22-03-2023,Near Miss,Lifting,1
+Site_7,15-03-2023,Equipment Defect,Traffic,1
+Site_7,28-03-2023,Near Miss,Fire,1
+Site_7,12-03-2023,Equipment Defect,Confined Space,0
+Site_7,26-03-2023,Training Gap,Fire,1
+Site_7,08-03-2023,Near Miss,Confined Space,1
+Site_7,27-03-2023,Near Miss,Fire,0
+Site_7,24-03-2023,Equipment Defect,Working at Height,0
+Site_7,09-03-2023,Overdue Inspection,Fire,1
+Site_7,22-03-2023,Unsafe Act,Traffic,0
+Site_7,27-03-2023,Equipment Defect,Working at Height,1
+Site_7,22-03-2023,Equipment Defect,Working at Height,0
+Site_7,18-03-2023,Overdue Inspection,Lifting,0
+Site_7,12-03-2023,Equipment Defect,Working at Height,1
+Site_7,20-04-2023,Equipment Defect,Confined Space,1
+Site_7,23-04-2023,Equipment Defect,Confined Space,1
+Site_7,26-04-2023,Unsafe Act,Working at Height,1
+Site_7,21-04-2023,Equipment Defect,Working at Height,1
+Site_7,21-04-2023,Overdue Inspection,Working at Height,1
+Site_7,05-04-2023,Near Miss,Lifting,0
+Site_7,14-04-2023,Training Gap,Confined Space,1
+Site_7,24-05-2023,Training Gap,Confined Space,0
+Site_7,24-05-2023,Overdue Inspection,Fire,1
+Site_7,20-05-2023,Training Gap,Confined Space,0
+Site_7,15-05-2023,Equipment Defect,Confined Space,1
+Site_7,17-05-2023,Equipment Defect,Traffic,1
+Site_7,04-06-2023,Overdue Inspection,Confined Space,1
+Site_7,20-06-2023,Near Miss,Confined Space,1
+Site_7,20-06-2023,Overdue Inspection,Electrical,1
+Site_7,10-06-2023,Training Gap,Confined Space,0
+Site_7,09-06-2023,Training Gap,Working at Height,1
+Site_7,04-06-2023,Unsafe Act,Traffic,1
+Site_7,21-06-2023,Overdue Inspection,Confined Space,0
+Site_7,05-06-2023,Near Miss,Fire,0
+Site_7,18-06-2023,Overdue Inspection,Electrical,1
+Site_7,17-06-2023,Near Miss,Lifting,1
+Site_7,05-06-2023,Overdue Inspection,Electrical,0
+Site_7,06-06-2023,Training Gap,Confined Space,1
+Site_7,27-06-2023,Overdue Inspection,Confined Space,0
+Site_7,17-06-2023,Near Miss,Electrical,0
+Site_7,26-07-2023,Unsafe Act,Fire,1
+Site_7,22-07-2023,Overdue Inspection,Working at Height,1
+Site_7,10-07-2023,Training Gap,Working at Height,1
+Site_7,21-07-2023,Equipment Defect,Working at Height,1
+Site_7,19-07-2023,Training Gap,Lifting,0
+Site_7,15-07-2023,Equipment Defect,Confined Space,1
+Site_7,11-07-2023,Training Gap,Working at Height,1
+Site_7,18-07-2023,Training Gap,Fire,1
+Site_7,25-07-2023,Training Gap,Lifting,0
+Site_7,22-08-2023,Unsafe Act,Traffic,1
+Site_7,06-08-2023,Equipment Defect,Traffic,1
+Site_7,03-08-2023,Overdue Inspection,Lifting,1
+Site_7,11-08-2023,Unsafe Act,Electrical,1
+Site_7,05-08-2023,Training Gap,Confined Space,1
+Site_7,17-08-2023,Unsafe Act,Confined Space,1
+Site_7,01-08-2023,Training Gap,Lifting,0
+Site_7,26-09-2023,Training Gap,Fire,1
+Site_7,02-09-2023,Near Miss,Confined Space,1
+Site_7,20-09-2023,Unsafe Act,Lifting,1
+Site_7,03-09-2023,Overdue Inspection,Traffic,0
+Site_7,21-09-2023,Training Gap,Electrical,1
+Site_7,10-09-2023,Overdue Inspection,Traffic,0
+Site_7,23-09-2023,Unsafe Act,Traffic,0
+Site_7,10-10-2023,Training Gap,Lifting,0
+Site_7,23-10-2023,Unsafe Act,Electrical,1
+Site_7,28-10-2023,Overdue Inspection,Confined Space,1
+Site_7,13-10-2023,Equipment Defect,Electrical,0
+Site_7,15-10-2023,Near Miss,Traffic,1
+Site_7,19-10-2023,Training Gap,Traffic,0
+Site_7,05-10-2023,Unsafe Act,Working at Height,1
+Site_7,08-10-2023,Near Miss,Fire,0
+Site_7,28-10-2023,Unsafe Act,Traffic,1
+Site_7,03-10-2023,Training Gap,Fire,1
+Site_7,17-10-2023,Training Gap,Working at Height,1
+Site_7,06-10-2023,Near Miss,Working at Height,0
+Site_7,05-10-2023,Equipment Defect,Electrical,1
+Site_7,22-10-2023,Overdue Inspection,Confined Space,1
+Site_7,26-11-2023,Equipment Defect,Electrical,1
+Site_7,08-11-2023,Near Miss,Fire,1
+Site_7,05-11-2023,Near Miss,Fire,0
+Site_7,21-11-2023,Unsafe Act,Fire,1
+Site_7,12-11-2023,Training Gap,Fire,1
+Site_7,17-11-2023,Training Gap,Lifting,0
+Site_7,10-12-2023,Training Gap,Working at Height,1
+Site_7,28-12-2023,Unsafe Act,Working at Height,0
+Site_7,13-12-2023,Equipment Defect,Fire,0
+Site_7,14-12-2023,Unsafe Act,Confined Space,1
+Site_7,25-12-2023,Training Gap,Fire,0
+Site_7,03-12-2023,Near Miss,Electrical,1
+Site_7,05-12-2023,Near Miss,Traffic,1
+Site_7,22-12-2023,Unsafe Act,Electrical,0
+Site_7,24-12-2023,Near Miss,Traffic,1
+Site_7,15-12-2023,Equipment Defect,Traffic,1
+Site_7,25-12-2023,Training Gap,Lifting,1
+Site_7,21-12-2023,Near Miss,Confined Space,0
+Site_7,17-01-2024,Equipment Defect,Electrical,1
+Site_7,12-01-2024,Equipment Defect,Lifting,0
+Site_7,14-01-2024,Training Gap,Lifting,1
+Site_7,20-01-2024,Unsafe Act,Confined Space,1
+Site_7,19-01-2024,Equipment Defect,Lifting,1
+Site_7,21-01-2024,Overdue Inspection,Lifting,1
+Site_7,17-01-2024,Unsafe Act,Fire,0
+Site_7,24-01-2024,Unsafe Act,Fire,1
+Site_7,01-01-2024,Unsafe Act,Confined Space,1
+Site_7,12-01-2024,Training Gap,Lifting,1
+Site_7,08-01-2024,Training Gap,Traffic,0
+Site_7,09-01-2024,Unsafe Act,Fire,1
+Site_7,07-01-2024,Overdue Inspection,Traffic,0
+Site_7,01-02-2024,Training Gap,Fire,1
+Site_7,04-02-2024,Overdue Inspection,Confined Space,1
+Site_7,06-02-2024,Unsafe Act,Electrical,1
+Site_7,06-02-2024,Near Miss,Confined Space,0
+Site_7,12-02-2024,Overdue Inspection,Traffic,1
+Site_7,23-03-2024,Equipment Defect,Confined Space,1
+Site_7,21-03-2024,Near Miss,Working at Height,1
+Site_7,02-03-2024,Training Gap,Traffic,0
+Site_7,02-03-2024,Training Gap,Lifting,0
+Site_7,10-03-2024,Unsafe Act,Traffic,1
+Site_7,21-03-2024,Unsafe Act,Confined Space,1
+Site_7,13-03-2024,Near Miss,Working at Height,1
+Site_7,14-03-2024,Equipment Defect,Electrical,1
+Site_7,14-03-2024,Near Miss,Traffic,1
+Site_7,26-03-2024,Unsafe Act,Traffic,1
+Site_7,14-03-2024,Overdue Inspection,Traffic,1
+Site_7,03-04-2024,Training Gap,Confined Space,1
+Site_7,18-04-2024,Overdue Inspection,Confined Space,0
+Site_7,18-04-2024,Equipment Defect,Electrical,1
+Site_7,11-04-2024,Overdue Inspection,Lifting,1
+Site_7,13-04-2024,Near Miss,Confined Space,1
+Site_7,01-04-2024,Near Miss,Traffic,1
+Site_7,12-04-2024,Unsafe Act,Traffic,0
+Site_7,25-04-2024,Training Gap,Fire,1
+Site_7,27-04-2024,Training Gap,Fire,0
+Site_7,09-04-2024,Near Miss,Confined Space,1
+Site_7,25-04-2024,Unsafe Act,Confined Space,0
+Site_7,04-04-2024,Training Gap,Lifting,1
+Site_7,12-05-2024,Near Miss,Traffic,1
+Site_7,02-05-2024,Unsafe Act,Traffic,1
+Site_7,25-05-2024,Equipment Defect,Fire,1
+Site_7,19-05-2024,Training Gap,Working at Height,0
+Site_7,05-05-2024,Near Miss,Working at Height,0
+Site_7,17-05-2024,Unsafe Act,Traffic,0
+Site_7,23-05-2024,Training Gap,Electrical,1
+Site_7,04-05-2024,Unsafe Act,Traffic,1
+Site_7,18-05-2024,Training Gap,Confined Space,1
+Site_7,01-05-2024,Unsafe Act,Fire,1
+Site_7,28-05-2024,Near Miss,Electrical,0
+Site_7,23-05-2024,Equipment Defect,Electrical,1
+Site_7,20-06-2024,Near Miss,Traffic,1
+Site_7,24-06-2024,Unsafe Act,Traffic,0
+Site_7,04-06-2024,Unsafe Act,Lifting,1
+Site_7,18-06-2024,Unsafe Act,Traffic,0
+Site_7,27-06-2024,Near Miss,Electrical,0
+Site_7,25-06-2024,Near Miss,Confined Space,1
+Site_7,09-06-2024,Overdue Inspection,Working at Height,1
+Site_7,15-06-2024,Near Miss,Traffic,0
+Site_7,20-06-2024,Near Miss,Working at Height,1
+Site_7,28-06-2024,Equipment Defect,Fire,0
+Site_7,09-06-2024,Near Miss,Lifting,1
+Site_7,12-06-2024,Training Gap,Traffic,1
+Site_7,18-06-2024,Equipment Defect,Working at Height,1
+Site_7,19-06-2024,Equipment Defect,Fire,1
+Site_7,21-07-2024,Equipment Defect,Working at Height,1
+Site_7,20-07-2024,Unsafe Act,Confined Space,0
+Site_7,12-07-2024,Equipment Defect,Working at Height,1
+Site_7,02-07-2024,Near Miss,Working at Height,1
+Site_7,09-07-2024,Overdue Inspection,Confined Space,1
+Site_7,06-07-2024,Near Miss,Working at Height,1
+Site_7,01-07-2024,Equipment Defect,Traffic,0
+Site_7,27-07-2024,Near Miss,Traffic,0
+Site_7,23-07-2024,Unsafe Act,Electrical,1
+Site_7,04-08-2024,Training Gap,Electrical,1
+Site_7,25-08-2024,Unsafe Act,Fire,1
+Site_7,07-08-2024,Equipment Defect,Lifting,0
+Site_7,26-08-2024,Overdue Inspection,Working at Height,0
+Site_7,10-08-2024,Equipment Defect,Lifting,0
+Site_7,17-08-2024,Equipment Defect,Fire,0
+Site_7,08-08-2024,Equipment Defect,Traffic,1
+Site_7,16-08-2024,Training Gap,Working at Height,0
+Site_7,26-08-2024,Equipment Defect,Traffic,1
+Site_7,26-08-2024,Unsafe Act,Lifting,0
+Site_7,11-08-2024,Unsafe Act,Traffic,0
+Site_7,15-09-2024,Near Miss,Confined Space,1
+Site_7,06-09-2024,Overdue Inspection,Confined Space,1
+Site_7,28-09-2024,Unsafe Act,Traffic,1
+Site_7,15-09-2024,Overdue Inspection,Working at Height,1
+Site_7,17-09-2024,Overdue Inspection,Confined Space,1
+Site_7,22-09-2024,Overdue Inspection,Lifting,1
+Site_7,23-09-2024,Near Miss,Working at Height,1
+Site_7,06-09-2024,Equipment Defect,Lifting,1
+Site_7,15-09-2024,Unsafe Act,Confined Space,0
+Site_7,13-09-2024,Equipment Defect,Fire,0
+Site_7,21-09-2024,Training Gap,Lifting,0
+Site_7,24-10-2024,Equipment Defect,Working at Height,1
+Site_7,25-10-2024,Overdue Inspection,Traffic,1
+Site_7,24-10-2024,Training Gap,Electrical,0
+Site_7,23-10-2024,Unsafe Act,Working at Height,1
+Site_7,06-10-2024,Equipment Defect,Working at Height,1
+Site_7,23-10-2024,Unsafe Act,Confined Space,1
+Site_7,15-10-2024,Overdue Inspection,Working at Height,1
+Site_7,24-10-2024,Training Gap,Electrical,1
+Site_7,23-10-2024,Training Gap,Lifting,1
+Site_7,17-10-2024,Equipment Defect,Working at Height,1
+Site_7,11-10-2024,Unsafe Act,Electrical,1
+Site_7,23-10-2024,Training Gap,Working at Height,0
+Site_7,05-10-2024,Training Gap,Traffic,0
+Site_7,14-10-2024,Training Gap,Working at Height,1
+Site_7,18-11-2024,Equipment Defect,Electrical,1
+Site_7,28-11-2024,Unsafe Act,Lifting,1
+Site_7,10-11-2024,Unsafe Act,Confined Space,1
+Site_7,03-11-2024,Near Miss,Confined Space,1
+Site_7,02-11-2024,Near Miss,Lifting,1
+Site_7,10-11-2024,Training Gap,Working at Height,1
+Site_7,12-11-2024,Overdue Inspection,Confined Space,1
+Site_7,05-11-2024,Near Miss,Working at Height,0
+Site_7,02-11-2024,Near Miss,Traffic,1
+Site_7,19-11-2024,Near Miss,Fire,1
+Site_7,10-11-2024,Near Miss,Electrical,0
+Site_7,13-12-2024,Equipment Defect,Fire,0
+Site_7,05-12-2024,Training Gap,Traffic,0
+Site_7,05-12-2024,Training Gap,Electrical,1
+Site_7,15-12-2024,Overdue Inspection,Confined Space,0
+Site_7,01-12-2024,Near Miss,Working at Height,0
+Site_8,24-01-2023,Unsafe Act,Working at Height,1
+Site_8,19-01-2023,Equipment Defect,Confined Space,0
+Site_8,01-01-2023,Near Miss,Fire,0
+Site_8,20-01-2023,Unsafe Act,Fire,1
+Site_8,06-01-2023,Overdue Inspection,Fire,1
+Site_8,14-02-2023,Near Miss,Lifting,1
+Site_8,07-02-2023,Training Gap,Traffic,1
+Site_8,14-02-2023,Overdue Inspection,Working at Height,0
+Site_8,18-02-2023,Overdue Inspection,Traffic,1
+Site_8,03-02-2023,Training Gap,Traffic,1
+Site_8,09-02-2023,Near Miss,Confined Space,0
+Site_8,19-02-2023,Overdue Inspection,Traffic,1
+Site_8,06-03-2023,Equipment Defect,Fire,0
+Site_8,03-03-2023,Training Gap,Working at Height,0
+Site_8,04-03-2023,Overdue Inspection,Electrical,1
+Site_8,11-03-2023,Training Gap,Electrical,1
+Site_8,10-03-2023,Overdue Inspection,Electrical,1
+Site_8,23-03-2023,Overdue Inspection,Lifting,1
+Site_8,08-03-2023,Training Gap,Electrical,0
+Site_8,12-04-2023,Unsafe Act,Confined Space,1
+Site_8,15-04-2023,Training Gap,Confined Space,0
+Site_8,28-04-2023,Equipment Defect,Traffic,0
+Site_8,14-04-2023,Near Miss,Electrical,0
+Site_8,28-04-2023,Training Gap,Confined Space,1
+Site_8,19-04-2023,Unsafe Act,Fire,1
+Site_8,27-04-2023,Near Miss,Traffic,0
+Site_8,15-04-2023,Overdue Inspection,Electrical,0
+Site_8,24-04-2023,Near Miss,Electrical,0
+Site_8,05-05-2023,Unsafe Act,Traffic,0
+Site_8,08-05-2023,Equipment Defect,Traffic,1
+Site_8,09-05-2023,Training Gap,Fire,1
+Site_8,17-05-2023,Training Gap,Traffic,1
+Site_8,04-05-2023,Equipment Defect,Traffic,0
+Site_8,10-05-2023,Near Miss,Fire,1
+Site_8,04-05-2023,Training Gap,Lifting,1
+Site_8,18-05-2023,Equipment Defect,Confined Space,1
+Site_8,18-05-2023,Near Miss,Confined Space,1
+Site_8,25-06-2023,Equipment Defect,Confined Space,0
+Site_8,03-06-2023,Training Gap,Fire,0
+Site_8,01-06-2023,Equipment Defect,Electrical,0
+Site_8,24-06-2023,Equipment Defect,Traffic,0
+Site_8,26-06-2023,Unsafe Act,Fire,1
+Site_8,07-06-2023,Overdue Inspection,Fire,0
+Site_8,06-06-2023,Overdue Inspection,Working at Height,1
+Site_8,20-06-2023,Equipment Defect,Electrical,1
+Site_8,17-06-2023,Overdue Inspection,Confined Space,1
+Site_8,18-06-2023,Overdue Inspection,Traffic,1
+Site_8,18-07-2023,Overdue Inspection,Electrical,0
+Site_8,16-07-2023,Overdue Inspection,Lifting,0
+Site_8,08-07-2023,Near Miss,Electrical,1
+Site_8,25-07-2023,Equipment Defect,Confined Space,1
+Site_8,28-07-2023,Equipment Defect,Traffic,0
+Site_8,14-07-2023,Overdue Inspection,Fire,1
+Site_8,27-07-2023,Near Miss,Working at Height,1
+Site_8,26-07-2023,Overdue Inspection,Electrical,1
+Site_8,01-07-2023,Near Miss,Confined Space,1
+Site_8,16-08-2023,Overdue Inspection,Lifting,0
+Site_8,23-08-2023,Near Miss,Lifting,0
+Site_8,26-08-2023,Near Miss,Fire,1
+Site_8,22-08-2023,Unsafe Act,Working at Height,0
+Site_8,07-08-2023,Overdue Inspection,Working at Height,1
+Site_8,24-08-2023,Training Gap,Fire,1
+Site_8,15-08-2023,Unsafe Act,Traffic,0
+Site_8,28-09-2023,Unsafe Act,Confined Space,1
+Site_8,15-09-2023,Unsafe Act,Fire,1
+Site_8,14-09-2023,Overdue Inspection,Lifting,0
+Site_8,17-09-2023,Overdue Inspection,Electrical,1
+Site_8,07-09-2023,Near Miss,Lifting,0
+Site_8,07-09-2023,Overdue Inspection,Confined Space,1
+Site_8,07-09-2023,Equipment Defect,Confined Space,1
+Site_8,23-09-2023,Near Miss,Electrical,1
+Site_8,07-09-2023,Near Miss,Traffic,0
+Site_8,17-09-2023,Training Gap,Electrical,1
+Site_8,27-09-2023,Overdue Inspection,Fire,0
+Site_8,10-09-2023,Near Miss,Traffic,0
+Site_8,17-09-2023,Equipment Defect,Fire,0
+Site_8,06-09-2023,Training Gap,Working at Height,1
+Site_8,17-10-2023,Near Miss,Lifting,0
+Site_8,16-10-2023,Equipment Defect,Confined Space,1
+Site_8,16-10-2023,Equipment Defect,Confined Space,0
+Site_8,02-10-2023,Near Miss,Confined Space,1
+Site_8,21-10-2023,Training Gap,Electrical,1
+Site_8,16-10-2023,Unsafe Act,Fire,1
+Site_8,18-10-2023,Training Gap,Electrical,1
+Site_8,11-10-2023,Near Miss,Confined Space,1
+Site_8,16-11-2023,Training Gap,Traffic,0
+Site_8,16-11-2023,Unsafe Act,Traffic,0
+Site_8,20-11-2023,Equipment Defect,Fire,1
+Site_8,26-11-2023,Unsafe Act,Confined Space,0
+Site_8,25-11-2023,Training Gap,Traffic,0
+Site_8,27-11-2023,Training Gap,Confined Space,0
+Site_8,25-11-2023,Equipment Defect,Electrical,1
+Site_8,18-11-2023,Unsafe Act,Lifting,0
+Site_8,04-12-2023,Training Gap,Lifting,1
+Site_8,09-12-2023,Overdue Inspection,Confined Space,1
+Site_8,13-12-2023,Equipment Defect,Traffic,0
+Site_8,28-12-2023,Overdue Inspection,Confined Space,1
+Site_8,19-12-2023,Near Miss,Working at Height,1
+Site_8,15-01-2024,Overdue Inspection,Fire,1
+Site_8,13-01-2024,Overdue Inspection,Traffic,1
+Site_8,17-01-2024,Training Gap,Confined Space,1
+Site_8,20-01-2024,Equipment Defect,Confined Space,0
+Site_8,27-01-2024,Equipment Defect,Working at Height,1
+Site_8,02-01-2024,Overdue Inspection,Traffic,0
+Site_8,05-01-2024,Overdue Inspection,Lifting,1
+Site_8,14-01-2024,Training Gap,Working at Height,1
+Site_8,06-01-2024,Unsafe Act,Working at Height,0
+Site_8,05-01-2024,Training Gap,Electrical,1
+Site_8,18-01-2024,Near Miss,Working at Height,0
+Site_8,20-01-2024,Unsafe Act,Confined Space,1
+Site_8,17-01-2024,Training Gap,Lifting,1
+Site_8,15-01-2024,Overdue Inspection,Traffic,0
+Site_8,05-02-2024,Near Miss,Working at Height,1
+Site_8,26-02-2024,Training Gap,Confined Space,0
+Site_8,11-02-2024,Near Miss,Electrical,1
+Site_8,14-02-2024,Near Miss,Electrical,0
+Site_8,04-02-2024,Training Gap,Fire,0
+Site_8,28-02-2024,Equipment Defect,Traffic,1
+Site_8,19-03-2024,Near Miss,Electrical,0
+Site_8,18-03-2024,Unsafe Act,Confined Space,1
+Site_8,10-03-2024,Training Gap,Traffic,1
+Site_8,18-03-2024,Equipment Defect,Lifting,1
+Site_8,08-03-2024,Near Miss,Fire,1
+Site_8,27-03-2024,Training Gap,Lifting,1
+Site_8,26-03-2024,Training Gap,Working at Height,1
+Site_8,18-03-2024,Near Miss,Electrical,0
+Site_8,01-03-2024,Training Gap,Traffic,0
+Site_8,18-03-2024,Near Miss,Traffic,0
+Site_8,26-03-2024,Equipment Defect,Traffic,0
+Site_8,11-03-2024,Equipment Defect,Confined Space,1
+Site_8,28-04-2024,Overdue Inspection,Traffic,1
+Site_8,24-04-2024,Equipment Defect,Lifting,1
+Site_8,06-04-2024,Unsafe Act,Working at Height,1
+Site_8,23-04-2024,Unsafe Act,Confined Space,0
+Site_8,24-04-2024,Overdue Inspection,Confined Space,1
+Site_8,04-04-2024,Equipment Defect,Traffic,0
+Site_8,09-04-2024,Equipment Defect,Lifting,0
+Site_8,20-04-2024,Unsafe Act,Lifting,1
+Site_8,13-04-2024,Equipment Defect,Fire,1
+Site_8,27-04-2024,Near Miss,Lifting,1
+Site_8,26-05-2024,Near Miss,Fire,1
+Site_8,15-05-2024,Overdue Inspection,Working at Height,1
+Site_8,03-05-2024,Overdue Inspection,Electrical,1
+Site_8,22-05-2024,Near Miss,Electrical,1
+Site_8,08-05-2024,Overdue Inspection,Confined Space,1
+Site_8,02-05-2024,Overdue Inspection,Confined Space,0
+Site_8,03-05-2024,Equipment Defect,Electrical,1
+Site_8,10-05-2024,Overdue Inspection,Lifting,1
+Site_8,24-05-2024,Near Miss,Lifting,0
+Site_8,23-05-2024,Unsafe Act,Confined Space,1
+Site_8,17-06-2024,Equipment Defect,Confined Space,0
+Site_8,23-06-2024,Near Miss,Fire,0
+Site_8,10-06-2024,Equipment Defect,Lifting,1
+Site_8,21-06-2024,Training Gap,Lifting,1
+Site_8,06-06-2024,Equipment Defect,Working at Height,0
+Site_8,27-06-2024,Overdue Inspection,Working at Height,1
+Site_8,17-06-2024,Unsafe Act,Confined Space,1
+Site_8,28-07-2024,Equipment Defect,Electrical,1
+Site_8,13-07-2024,Overdue Inspection,Confined Space,1
+Site_8,22-07-2024,Equipment Defect,Fire,1
+Site_8,15-07-2024,Training Gap,Traffic,1
+Site_8,20-07-2024,Unsafe Act,Confined Space,0
+Site_8,14-08-2024,Training Gap,Fire,1
+Site_8,26-08-2024,Unsafe Act,Lifting,1
+Site_8,15-08-2024,Overdue Inspection,Working at Height,1
+Site_8,17-08-2024,Overdue Inspection,Traffic,1
+Site_8,15-08-2024,Unsafe Act,Traffic,1
+Site_8,03-08-2024,Overdue Inspection,Fire,1
+Site_8,11-08-2024,Near Miss,Working at Height,0
+Site_8,20-08-2024,Training Gap,Electrical,1
+Site_8,14-08-2024,Training Gap,Working at Height,1
+Site_8,24-08-2024,Equipment Defect,Traffic,0
+Site_8,09-08-2024,Near Miss,Traffic,1
+Site_8,26-08-2024,Equipment Defect,Lifting,1
+Site_8,21-08-2024,Overdue Inspection,Fire,0
+Site_8,11-09-2024,Training Gap,Traffic,0
+Site_8,10-09-2024,Unsafe Act,Confined Space,0
+Site_8,05-09-2024,Unsafe Act,Fire,1
+Site_8,25-09-2024,Unsafe Act,Traffic,0
+Site_8,04-09-2024,Training Gap,Electrical,1
+Site_8,12-09-2024,Equipment Defect,Traffic,1
+Site_8,16-09-2024,Overdue Inspection,Confined Space,1
+Site_8,03-09-2024,Training Gap,Fire,1
+Site_8,25-09-2024,Equipment Defect,Lifting,0
+Site_8,14-09-2024,Equipment Defect,Working at Height,1
+Site_8,05-09-2024,Unsafe Act,Fire,0
+Site_8,26-09-2024,Training Gap,Electrical,0
+Site_8,12-09-2024,Overdue Inspection,Lifting,0
+Site_8,16-10-2024,Near Miss,Working at Height,1
+Site_8,27-10-2024,Near Miss,Fire,1
+Site_8,15-10-2024,Unsafe Act,Electrical,0
+Site_8,23-10-2024,Equipment Defect,Fire,0
+Site_8,08-10-2024,Unsafe Act,Working at Height,0
+Site_8,21-11-2024,Overdue Inspection,Electrical,1
+Site_8,18-11-2024,Training Gap,Confined Space,1
+Site_8,04-11-2024,Near Miss,Confined Space,1
+Site_8,26-11-2024,Training Gap,Confined Space,0
+Site_8,18-11-2024,Training Gap,Working at Height,0
+Site_8,27-11-2024,Near Miss,Working at Height,0
+Site_8,20-11-2024,Equipment Defect,Lifting,0
+Site_8,09-11-2024,Training Gap,Traffic,1
+Site_8,28-11-2024,Near Miss,Confined Space,1
+Site_8,04-11-2024,Near Miss,Traffic,1
+Site_8,24-11-2024,Training Gap,Lifting,1
+Site_8,04-11-2024,Near Miss,Lifting,0
+Site_8,07-11-2024,Unsafe Act,Confined Space,1
+Site_8,04-12-2024,Unsafe Act,Electrical,0
+Site_8,05-12-2024,Training Gap,Working at Height,1
+Site_8,04-12-2024,Unsafe Act,Fire,1
+Site_8,10-12-2024,Equipment Defect,Traffic,1
+Site_8,15-12-2024,Overdue Inspection,Confined Space,1
+Site_8,18-12-2024,Unsafe Act,Fire,1
+Site_8,01-12-2024,Unsafe Act,Fire,0
+Site_8,10-12-2024,Equipment Defect,Fire,0
+Site_8,01-12-2024,Near Miss,Traffic,0
+Site_8,16-12-2024,Overdue Inspection,Lifting,1
+Site_8,10-12-2024,Equipment Defect,Fire,1
+Site_8,21-12-2024,Near Miss,Working at Height,1
+Site_8,19-12-2024,Near Miss,Lifting,0
+Site_9,22-01-2023,Unsafe Act,Confined Space,1
+Site_9,14-01-2023,Equipment Defect,Traffic,1
+Site_9,13-01-2023,Equipment Defect,Confined Space,1
+Site_9,09-01-2023,Training Gap,Lifting,1
+Site_9,09-01-2023,Equipment Defect,Traffic,0
+Site_9,07-01-2023,Equipment Defect,Confined Space,0
+Site_9,28-01-2023,Unsafe Act,Lifting,1
+Site_9,06-01-2023,Unsafe Act,Fire,0
+Site_9,25-01-2023,Training Gap,Lifting,1
+Site_9,24-01-2023,Unsafe Act,Traffic,1
+Site_9,02-01-2023,Equipment Defect,Electrical,1
+Site_9,26-01-2023,Training Gap,Confined Space,0
+Site_9,24-01-2023,Unsafe Act,Electrical,1
+Site_9,16-02-2023,Equipment Defect,Lifting,1
+Site_9,26-02-2023,Training Gap,Working at Height,0
+Site_9,04-02-2023,Near Miss,Traffic,0
+Site_9,21-02-2023,Unsafe Act,Working at Height,0
+Site_9,03-02-2023,Unsafe Act,Working at Height,0
+Site_9,16-02-2023,Training Gap,Working at Height,0
+Site_9,08-02-2023,Overdue Inspection,Traffic,1
+Site_9,02-02-2023,Training Gap,Working at Height,1
+Site_9,16-03-2023,Equipment Defect,Confined Space,0
+Site_9,01-03-2023,Equipment Defect,Working at Height,1
+Site_9,03-03-2023,Training Gap,Lifting,1
+Site_9,09-03-2023,Training Gap,Fire,1
+Site_9,07-03-2023,Unsafe Act,Fire,0
+Site_9,15-03-2023,Unsafe Act,Traffic,1
+Site_9,16-04-2023,Equipment Defect,Traffic,1
+Site_9,24-04-2023,Training Gap,Confined Space,0
+Site_9,15-04-2023,Equipment Defect,Fire,0
+Site_9,28-04-2023,Unsafe Act,Lifting,1
+Site_9,26-04-2023,Overdue Inspection,Lifting,0
+Site_9,28-04-2023,Training Gap,Electrical,1
+Site_9,23-04-2023,Equipment Defect,Working at Height,0
+Site_9,13-04-2023,Unsafe Act,Working at Height,1
+Site_9,10-04-2023,Unsafe Act,Traffic,1
+Site_9,21-04-2023,Equipment Defect,Lifting,0
+Site_9,14-04-2023,Equipment Defect,Lifting,0
+Site_9,15-05-2023,Near Miss,Confined Space,1
+Site_9,02-05-2023,Overdue Inspection,Lifting,1
+Site_9,23-05-2023,Overdue Inspection,Fire,1
+Site_9,07-05-2023,Training Gap,Traffic,1
+Site_9,19-05-2023,Overdue Inspection,Traffic,1
+Site_9,14-05-2023,Near Miss,Electrical,0
+Site_9,15-06-2023,Equipment Defect,Traffic,0
+Site_9,17-06-2023,Near Miss,Lifting,1
+Site_9,08-06-2023,Training Gap,Lifting,0
+Site_9,14-06-2023,Overdue Inspection,Electrical,1
+Site_9,14-06-2023,Near Miss,Traffic,1
+Site_9,12-06-2023,Training Gap,Working at Height,1
+Site_9,04-06-2023,Near Miss,Traffic,0
+Site_9,11-06-2023,Overdue Inspection,Traffic,1
+Site_9,21-06-2023,Equipment Defect,Traffic,0
+Site_9,26-06-2023,Overdue Inspection,Fire,0
+Site_9,02-06-2023,Overdue Inspection,Working at Height,0
+Site_9,12-06-2023,Overdue Inspection,Traffic,0
+Site_9,17-06-2023,Overdue Inspection,Lifting,1
+Site_9,01-06-2023,Unsafe Act,Fire,0
+Site_9,01-07-2023,Training Gap,Traffic,1
+Site_9,06-07-2023,Equipment Defect,Working at Height,0
+Site_9,03-07-2023,Unsafe Act,Electrical,1
+Site_9,08-07-2023,Equipment Defect,Electrical,0
+Site_9,19-07-2023,Training Gap,Working at Height,1
+Site_9,20-07-2023,Overdue Inspection,Confined Space,1
+Site_9,20-07-2023,Training Gap,Lifting,0
+Site_9,16-07-2023,Unsafe Act,Electrical,0
+Site_9,25-07-2023,Unsafe Act,Fire,0
+Site_9,08-08-2023,Overdue Inspection,Confined Space,1
+Site_9,22-08-2023,Training Gap,Confined Space,1
+Site_9,03-08-2023,Overdue Inspection,Confined Space,1
+Site_9,22-08-2023,Training Gap,Traffic,0
+Site_9,07-08-2023,Training Gap,Lifting,1
+Site_9,03-08-2023,Near Miss,Lifting,1
+Site_9,28-09-2023,Near Miss,Lifting,0
+Site_9,17-09-2023,Training Gap,Fire,1
+Site_9,27-09-2023,Training Gap,Working at Height,1
+Site_9,17-09-2023,Near Miss,Working at Height,0
+Site_9,18-09-2023,Training Gap,Lifting,1
+Site_9,23-09-2023,Near Miss,Traffic,1
+Site_9,22-09-2023,Training Gap,Working at Height,1
+Site_9,02-09-2023,Near Miss,Traffic,0
+Site_9,19-09-2023,Overdue Inspection,Working at Height,0
+Site_9,07-09-2023,Near Miss,Lifting,1
+Site_9,27-09-2023,Equipment Defect,Fire,0
+Site_9,01-09-2023,Overdue Inspection,Confined Space,0
+Site_9,02-09-2023,Near Miss,Fire,1
+Site_9,24-10-2023,Near Miss,Fire,0
+Site_9,12-10-2023,Training Gap,Working at Height,0
+Site_9,20-10-2023,Unsafe Act,Confined Space,1
+Site_9,23-10-2023,Equipment Defect,Fire,1
+Site_9,20-10-2023,Training Gap,Lifting,1
+Site_9,25-10-2023,Training Gap,Fire,1
+Site_9,15-11-2023,Equipment Defect,Traffic,1
+Site_9,24-11-2023,Training Gap,Confined Space,0
+Site_9,22-11-2023,Overdue Inspection,Working at Height,0
+Site_9,03-11-2023,Training Gap,Confined Space,1
+Site_9,12-11-2023,Overdue Inspection,Traffic,1
+Site_9,17-11-2023,Training Gap,Working at Height,1
+Site_9,08-11-2023,Near Miss,Lifting,0
+Site_9,09-11-2023,Near Miss,Confined Space,0
+Site_9,15-11-2023,Overdue Inspection,Confined Space,1
+Site_9,07-11-2023,Unsafe Act,Electrical,1
+Site_9,08-11-2023,Unsafe Act,Electrical,1
+Site_9,12-12-2023,Near Miss,Traffic,1
+Site_9,04-12-2023,Overdue Inspection,Electrical,0
+Site_9,25-12-2023,Near Miss,Confined Space,1
+Site_9,16-12-2023,Near Miss,Fire,1
+Site_9,20-12-2023,Equipment Defect,Electrical,1
+Site_9,21-12-2023,Equipment Defect,Electrical,0
+Site_9,19-12-2023,Unsafe Act,Electrical,1
+Site_9,08-12-2023,Training Gap,Electrical,0
+Site_9,05-12-2023,Training Gap,Working at Height,1
+Site_9,16-12-2023,Equipment Defect,Confined Space,1
+Site_9,17-12-2023,Unsafe Act,Traffic,1
+Site_9,23-12-2023,Equipment Defect,Traffic,1
+Site_9,20-12-2023,Near Miss,Confined Space,0
+Site_9,23-12-2023,Unsafe Act,Electrical,0
+Site_9,22-01-2024,Equipment Defect,Confined Space,1
+Site_9,17-01-2024,Overdue Inspection,Lifting,0
+Site_9,12-01-2024,Training Gap,Fire,1
+Site_9,08-01-2024,Overdue Inspection,Electrical,1
+Site_9,28-01-2024,Equipment Defect,Fire,1
+Site_9,18-01-2024,Near Miss,Working at Height,0
+Site_9,12-01-2024,Unsafe Act,Confined Space,1
+Site_9,11-01-2024,Training Gap,Electrical,0
+Site_9,09-01-2024,Training Gap,Lifting,1
+Site_9,13-01-2024,Near Miss,Lifting,1
+Site_9,01-01-2024,Equipment Defect,Fire,1
+Site_9,28-01-2024,Near Miss,Lifting,0
+Site_9,14-02-2024,Overdue Inspection,Electrical,0
+Site_9,13-02-2024,Near Miss,Confined Space,1
+Site_9,06-02-2024,Training Gap,Electrical,1
+Site_9,05-02-2024,Near Miss,Lifting,0
+Site_9,28-02-2024,Overdue Inspection,Lifting,1
+Site_9,26-02-2024,Equipment Defect,Working at Height,1
+Site_9,26-02-2024,Overdue Inspection,Fire,0
+Site_9,21-02-2024,Near Miss,Traffic,1
+Site_9,26-02-2024,Unsafe Act,Working at Height,1
+Site_9,25-02-2024,Equipment Defect,Working at Height,0
+Site_9,06-03-2024,Training Gap,Traffic,1
+Site_9,23-03-2024,Overdue Inspection,Traffic,1
+Site_9,12-03-2024,Unsafe Act,Confined Space,1
+Site_9,04-03-2024,Near Miss,Fire,0
+Site_9,06-03-2024,Overdue Inspection,Electrical,1
+Site_9,26-03-2024,Unsafe Act,Confined Space,1
+Site_9,18-03-2024,Overdue Inspection,Fire,0
+Site_9,13-03-2024,Unsafe Act,Fire,1
+Site_9,09-03-2024,Near Miss,Confined Space,0
+Site_9,24-04-2024,Overdue Inspection,Lifting,1
+Site_9,21-04-2024,Near Miss,Confined Space,1
+Site_9,17-04-2024,Near Miss,Traffic,0
+Site_9,07-04-2024,Unsafe Act,Lifting,1
+Site_9,25-04-2024,Training Gap,Confined Space,0
+Site_9,28-04-2024,Unsafe Act,Confined Space,0
+Site_9,02-04-2024,Overdue Inspection,Fire,1
+Site_9,18-04-2024,Training Gap,Fire,0
+Site_9,06-04-2024,Unsafe Act,Traffic,1
+Site_9,26-05-2024,Training Gap,Working at Height,1
+Site_9,24-05-2024,Unsafe Act,Traffic,1
+Site_9,16-05-2024,Training Gap,Working at Height,1
+Site_9,27-05-2024,Near Miss,Fire,0
+Site_9,05-05-2024,Unsafe Act,Traffic,0
+Site_9,07-05-2024,Overdue Inspection,Electrical,1
+Site_9,01-05-2024,Unsafe Act,Working at Height,0
+Site_9,04-05-2024,Training Gap,Confined Space,1
+Site_9,01-05-2024,Near Miss,Fire,1
+Site_9,15-05-2024,Overdue Inspection,Traffic,0
+Site_9,04-05-2024,Unsafe Act,Electrical,1
+Site_9,17-05-2024,Overdue Inspection,Lifting,0
+Site_9,09-05-2024,Overdue Inspection,Confined Space,0
+Site_9,21-06-2024,Equipment Defect,Fire,1
+Site_9,23-06-2024,Equipment Defect,Working at Height,1
+Site_9,21-06-2024,Training Gap,Fire,1
+Site_9,19-06-2024,Near Miss,Working at Height,1
+Site_9,24-06-2024,Near Miss,Traffic,0
+Site_9,24-06-2024,Overdue Inspection,Electrical,1
+Site_9,11-06-2024,Unsafe Act,Fire,1
+Site_9,18-06-2024,Near Miss,Fire,1
+Site_9,01-06-2024,Training Gap,Fire,1
+Site_9,13-07-2024,Unsafe Act,Fire,0
+Site_9,15-07-2024,Training Gap,Electrical,1
+Site_9,07-07-2024,Overdue Inspection,Fire,1
+Site_9,21-07-2024,Near Miss,Traffic,1
+Site_9,20-07-2024,Overdue Inspection,Electrical,1
+Site_9,04-07-2024,Equipment Defect,Fire,0
+Site_9,13-07-2024,Near Miss,Traffic,1
+Site_9,02-07-2024,Overdue Inspection,Lifting,1
+Site_9,16-08-2024,Unsafe Act,Traffic,1
+Site_9,06-08-2024,Unsafe Act,Traffic,1
+Site_9,27-08-2024,Near Miss,Traffic,1
+Site_9,25-08-2024,Unsafe Act,Fire,1
+Site_9,13-08-2024,Near Miss,Lifting,1
+Site_9,02-08-2024,Equipment Defect,Traffic,1
+Site_9,09-08-2024,Equipment Defect,Working at Height,1
+Site_9,05-08-2024,Equipment Defect,Working at Height,0
+Site_9,08-08-2024,Overdue Inspection,Working at Height,0
+Site_9,19-08-2024,Unsafe Act,Traffic,1
+Site_9,15-08-2024,Near Miss,Electrical,0
+Site_9,27-09-2024,Unsafe Act,Working at Height,0
+Site_9,19-09-2024,Overdue Inspection,Fire,1
+Site_9,01-09-2024,Overdue Inspection,Confined Space,1
+Site_9,05-09-2024,Near Miss,Electrical,0
+Site_9,08-09-2024,Unsafe Act,Fire,1
+Site_9,26-09-2024,Unsafe Act,Lifting,0
+Site_9,17-09-2024,Training Gap,Confined Space,1
+Site_9,27-09-2024,Unsafe Act,Lifting,1
+Site_9,08-09-2024,Overdue Inspection,Traffic,0
+Site_9,19-09-2024,Near Miss,Working at Height,0
+Site_9,24-10-2024,Equipment Defect,Working at Height,1
+Site_9,21-10-2024,Near Miss,Lifting,0
+Site_9,13-10-2024,Near Miss,Working at Height,1
+Site_9,24-10-2024,Near Miss,Fire,1
+Site_9,13-10-2024,Unsafe Act,Fire,1
+Site_9,06-10-2024,Overdue Inspection,Traffic,0
+Site_9,21-10-2024,Unsafe Act,Electrical,1
+Site_9,12-10-2024,Overdue Inspection,Confined Space,1
+Site_9,06-10-2024,Equipment Defect,Fire,1
+Site_9,15-10-2024,Unsafe Act,Fire,0
+Site_9,06-10-2024,Training Gap,Confined Space,0
+Site_9,19-10-2024,Unsafe Act,Working at Height,1
+Site_9,28-10-2024,Training Gap,Electrical,0
+Site_9,20-11-2024,Near Miss,Working at Height,0
+Site_9,21-11-2024,Near Miss,Traffic,0
+Site_9,23-11-2024,Training Gap,Electrical,1
+Site_9,27-11-2024,Overdue Inspection,Fire,1
+Site_9,27-11-2024,Unsafe Act,Working at Height,0
+Site_9,20-12-2024,Overdue Inspection,Lifting,1
+Site_9,22-12-2024,Equipment Defect,Working at Height,1
+Site_9,09-12-2024,Equipment Defect,Traffic,1
+Site_9,02-12-2024,Unsafe Act,Traffic,1
+Site_9,02-12-2024,Training Gap,Confined Space,0
+Site_9,11-12-2024,Training Gap,Traffic,1
+Site_10,20-01-2023,Near Miss,Fire,1
+Site_10,09-01-2023,Unsafe Act,Working at Height,1
+Site_10,05-01-2023,Unsafe Act,Fire,0
+Site_10,06-01-2023,Overdue Inspection,Fire,1
+Site_10,06-01-2023,Training Gap,Electrical,1
+Site_10,26-01-2023,Near Miss,Working at Height,1
+Site_10,27-01-2023,Training Gap,Traffic,1
+Site_10,02-01-2023,Unsafe Act,Fire,1
+Site_10,10-01-2023,Unsafe Act,Working at Height,1
+Site_10,13-01-2023,Unsafe Act,Lifting,1
+Site_10,15-02-2023,Equipment Defect,Electrical,0
+Site_10,05-02-2023,Equipment Defect,Electrical,1
+Site_10,25-02-2023,Training Gap,Fire,1
+Site_10,18-02-2023,Near Miss,Electrical,1
+Site_10,07-02-2023,Unsafe Act,Fire,1
+Site_10,26-02-2023,Near Miss,Traffic,1
+Site_10,12-02-2023,Unsafe Act,Traffic,1
+Site_10,15-02-2023,Equipment Defect,Confined Space,1
+Site_10,20-02-2023,Training Gap,Working at Height,1
+Site_10,27-02-2023,Near Miss,Fire,0
+Site_10,18-03-2023,Equipment Defect,Working at Height,1
+Site_10,16-03-2023,Unsafe Act,Fire,0
+Site_10,22-03-2023,Near Miss,Fire,1
+Site_10,18-03-2023,Overdue Inspection,Confined Space,1
+Site_10,07-03-2023,Overdue Inspection,Lifting,1
+Site_10,28-04-2023,Equipment Defect,Fire,0
+Site_10,15-04-2023,Unsafe Act,Lifting,1
+Site_10,14-04-2023,Unsafe Act,Lifting,0
+Site_10,21-04-2023,Unsafe Act,Confined Space,1
+Site_10,07-04-2023,Unsafe Act,Traffic,1
+Site_10,23-04-2023,Near Miss,Electrical,1
+Site_10,17-04-2023,Training Gap,Electrical,1
+Site_10,28-04-2023,Overdue Inspection,Fire,1
+Site_10,08-04-2023,Near Miss,Working at Height,1
+Site_10,07-04-2023,Near Miss,Working at Height,0
+Site_10,02-04-2023,Near Miss,Confined Space,1
+Site_10,28-05-2023,Unsafe Act,Lifting,1
+Site_10,14-05-2023,Equipment Defect,Confined Space,0
+Site_10,28-05-2023,Training Gap,Traffic,1
+Site_10,26-05-2023,Training Gap,Lifting,0
+Site_10,17-05-2023,Equipment Defect,Electrical,1
+Site_10,02-05-2023,Overdue Inspection,Working at Height,0
+Site_10,18-05-2023,Overdue Inspection,Working at Height,1
+Site_10,18-05-2023,Near Miss,Lifting,0
+Site_10,14-05-2023,Near Miss,Fire,1
+Site_10,15-05-2023,Unsafe Act,Traffic,0
+Site_10,20-06-2023,Unsafe Act,Lifting,1
+Site_10,02-06-2023,Equipment Defect,Fire,1
+Site_10,01-06-2023,Near Miss,Fire,1
+Site_10,16-06-2023,Equipment Defect,Lifting,1
+Site_10,11-06-2023,Unsafe Act,Working at Height,1
+Site_10,13-06-2023,Overdue Inspection,Fire,0
+Site_10,05-06-2023,Equipment Defect,Traffic,1
+Site_10,01-06-2023,Unsafe Act,Confined Space,1
+Site_10,06-06-2023,Training Gap,Fire,1
+Site_10,09-06-2023,Equipment Defect,Working at Height,0
+Site_10,10-06-2023,Unsafe Act,Lifting,1
+Site_10,16-06-2023,Near Miss,Working at Height,1
+Site_10,21-06-2023,Equipment Defect,Traffic,1
+Site_10,21-06-2023,Near Miss,Traffic,0
+Site_10,09-07-2023,Equipment Defect,Working at Height,1
+Site_10,07-07-2023,Near Miss,Working at Height,0
+Site_10,06-07-2023,Unsafe Act,Lifting,1
+Site_10,25-07-2023,Equipment Defect,Confined Space,0
+Site_10,03-07-2023,Equipment Defect,Fire,1
+Site_10,10-07-2023,Unsafe Act,Confined Space,1
+Site_10,11-07-2023,Overdue Inspection,Working at Height,1
+Site_10,26-07-2023,Near Miss,Fire,1
+Site_10,10-07-2023,Equipment Defect,Working at Height,0
+Site_10,08-08-2023,Overdue Inspection,Working at Height,0
+Site_10,01-08-2023,Unsafe Act,Traffic,0
+Site_10,28-08-2023,Equipment Defect,Working at Height,1
+Site_10,21-08-2023,Overdue Inspection,Lifting,1
+Site_10,23-08-2023,Unsafe Act,Fire,0
+Site_10,16-08-2023,Overdue Inspection,Lifting,1
+Site_10,11-08-2023,Unsafe Act,Working at Height,0
+Site_10,22-08-2023,Equipment Defect,Traffic,1
+Site_10,03-08-2023,Equipment Defect,Confined Space,0
+Site_10,10-09-2023,Unsafe Act,Fire,0
+Site_10,04-09-2023,Training Gap,Lifting,1
+Site_10,26-09-2023,Near Miss,Fire,0
+Site_10,13-09-2023,Near Miss,Traffic,1
+Site_10,14-09-2023,Equipment Defect,Electrical,1
+Site_10,18-09-2023,Near Miss,Traffic,1
+Site_10,15-09-2023,Training Gap,Lifting,1
+Site_10,26-09-2023,Near Miss,Electrical,1
+Site_10,20-10-2023,Unsafe Act,Lifting,1
+Site_10,14-10-2023,Unsafe Act,Confined Space,1
+Site_10,05-10-2023,Overdue Inspection,Confined Space,0
+Site_10,11-10-2023,Equipment Defect,Working at Height,1
+Site_10,04-10-2023,Overdue Inspection,Traffic,1
+Site_10,17-10-2023,Training Gap,Working at Height,1
+Site_10,10-10-2023,Training Gap,Working at Height,0
+Site_10,18-10-2023,Equipment Defect,Traffic,1
+Site_10,18-10-2023,Unsafe Act,Lifting,1
+Site_10,17-10-2023,Training Gap,Lifting,1
+Site_10,03-11-2023,Overdue Inspection,Confined Space,1
+Site_10,06-11-2023,Training Gap,Confined Space,1
+Site_10,03-11-2023,Training Gap,Traffic,1
+Site_10,24-11-2023,Overdue Inspection,Fire,1
+Site_10,24-11-2023,Training Gap,Working at Height,1
+Site_10,26-11-2023,Equipment Defect,Confined Space,0
+Site_10,19-11-2023,Training Gap,Working at Height,0
+Site_10,10-11-2023,Unsafe Act,Electrical,1
+Site_10,19-11-2023,Near Miss,Lifting,1
+Site_10,04-12-2023,Training Gap,Confined Space,0
+Site_10,23-12-2023,Equipment Defect,Confined Space,0
+Site_10,23-12-2023,Overdue Inspection,Confined Space,1
+Site_10,08-12-2023,Near Miss,Traffic,1
+Site_10,12-12-2023,Training Gap,Lifting,0
+Site_10,28-12-2023,Unsafe Act,Fire,0
+Site_10,16-12-2023,Unsafe Act,Traffic,1
+Site_10,12-12-2023,Equipment Defect,Fire,0
+Site_10,23-01-2024,Unsafe Act,Working at Height,1
+Site_10,19-01-2024,Training Gap,Confined Space,0
+Site_10,03-01-2024,Overdue Inspection,Confined Space,0
+Site_10,21-01-2024,Training Gap,Lifting,1
+Site_10,13-01-2024,Unsafe Act,Confined Space,1
+Site_10,11-01-2024,Unsafe Act,Electrical,0
+Site_10,03-01-2024,Overdue Inspection,Lifting,1
+Site_10,15-02-2024,Overdue Inspection,Electrical,1
+Site_10,28-02-2024,Near Miss,Fire,0
+Site_10,11-02-2024,Overdue Inspection,Fire,1
+Site_10,05-02-2024,Unsafe Act,Lifting,1
+Site_10,04-02-2024,Unsafe Act,Lifting,1
+Site_10,05-02-2024,Training Gap,Lifting,1
+Site_10,26-02-2024,Unsafe Act,Traffic,0
+Site_10,28-02-2024,Unsafe Act,Traffic,1
+Site_10,22-02-2024,Overdue Inspection,Electrical,0
+Site_10,04-02-2024,Unsafe Act,Lifting,1
+Site_10,20-02-2024,Training Gap,Fire,1
+Site_10,04-02-2024,Near Miss,Confined Space,1
+Site_10,26-02-2024,Training Gap,Electrical,1
+Site_10,25-02-2024,Equipment Defect,Traffic,1
+Site_10,09-03-2024,Training Gap,Working at Height,1
+Site_10,08-03-2024,Overdue Inspection,Confined Space,0
+Site_10,06-03-2024,Overdue Inspection,Electrical,1
+Site_10,17-03-2024,Unsafe Act,Electrical,0
+Site_10,11-03-2024,Unsafe Act,Electrical,1
+Site_10,03-03-2024,Unsafe Act,Working at Height,0
+Site_10,26-03-2024,Equipment Defect,Traffic,1
+Site_10,15-03-2024,Unsafe Act,Confined Space,1
+Site_10,20-03-2024,Equipment Defect,Lifting,0
+Site_10,23-03-2024,Unsafe Act,Fire,1
+Site_10,28-03-2024,Overdue Inspection,Confined Space,0
+Site_10,04-03-2024,Near Miss,Working at Height,0
+Site_10,19-04-2024,Training Gap,Working at Height,0
+Site_10,13-04-2024,Unsafe Act,Fire,0
+Site_10,13-04-2024,Training Gap,Traffic,1
+Site_10,12-04-2024,Training Gap,Fire,1
+Site_10,27-04-2024,Unsafe Act,Fire,0
+Site_10,24-04-2024,Near Miss,Lifting,1
+Site_10,25-04-2024,Training Gap,Confined Space,1
+Site_10,15-04-2024,Near Miss,Lifting,1
+Site_10,01-04-2024,Equipment Defect,Lifting,0
+Site_10,26-04-2024,Unsafe Act,Traffic,1
+Site_10,23-04-2024,Equipment Defect,Lifting,1
+Site_10,17-05-2024,Training Gap,Traffic,1
+Site_10,15-05-2024,Equipment Defect,Lifting,0
+Site_10,21-05-2024,Equipment Defect,Traffic,0
+Site_10,17-05-2024,Equipment Defect,Fire,1
+Site_10,02-05-2024,Unsafe Act,Lifting,0
+Site_10,20-05-2024,Unsafe Act,Fire,1
+Site_10,07-05-2024,Equipment Defect,Electrical,0
+Site_10,03-05-2024,Equipment Defect,Traffic,1
+Site_10,13-05-2024,Training Gap,Confined Space,1
+Site_10,02-05-2024,Overdue Inspection,Fire,1
+Site_10,17-05-2024,Equipment Defect,Working at Height,1
+Site_10,15-06-2024,Overdue Inspection,Fire,1
+Site_10,05-06-2024,Overdue Inspection,Fire,0
+Site_10,20-06-2024,Near Miss,Traffic,0
+Site_10,03-06-2024,Overdue Inspection,Electrical,0
+Site_10,18-06-2024,Near Miss,Electrical,0
+Site_10,04-06-2024,Overdue Inspection,Confined Space,1
+Site_10,12-06-2024,Equipment Defect,Fire,1
+Site_10,24-07-2024,Training Gap,Confined Space,0
+Site_10,19-07-2024,Equipment Defect,Fire,0
+Site_10,11-07-2024,Equipment Defect,Traffic,1
+Site_10,12-07-2024,Unsafe Act,Traffic,1
+Site_10,22-07-2024,Unsafe Act,Electrical,0
+Site_10,06-07-2024,Training Gap,Confined Space,0
+Site_10,26-07-2024,Unsafe Act,Lifting,0
+Site_10,28-07-2024,Near Miss,Traffic,1
+Site_10,05-07-2024,Near Miss,Lifting,0
+Site_10,22-08-2024,Near Miss,Confined Space,0
+Site_10,11-08-2024,Training Gap,Lifting,0
+Site_10,15-08-2024,Equipment Defect,Electrical,1
+Site_10,18-08-2024,Equipment Defect,Fire,1
+Site_10,16-08-2024,Training Gap,Electrical,1
+Site_10,08-08-2024,Near Miss,Confined Space,0
+Site_10,15-08-2024,Unsafe Act,Working at Height,1
+Site_10,12-09-2024,Unsafe Act,Traffic,1
+Site_10,20-09-2024,Equipment Defect,Electrical,1
+Site_10,09-09-2024,Overdue Inspection,Working at Height,1
+Site_10,07-09-2024,Unsafe Act,Electrical,0
+Site_10,26-09-2024,Near Miss,Lifting,1
+Site_10,12-09-2024,Training Gap,Confined Space,1
+Site_10,28-09-2024,Training Gap,Confined Space,0
+Site_10,18-09-2024,Unsafe Act,Fire,1
+Site_10,05-09-2024,Near Miss,Traffic,1
+Site_10,05-09-2024,Overdue Inspection,Working at Height,0
+Site_10,28-09-2024,Equipment Defect,Fire,1
+Site_10,23-10-2024,Equipment Defect,Confined Space,0
+Site_10,17-10-2024,Equipment Defect,Lifting,1
+Site_10,03-10-2024,Near Miss,Confined Space,1
+Site_10,26-10-2024,Training Gap,Traffic,0
+Site_10,08-10-2024,Overdue Inspection,Traffic,0
+Site_10,15-10-2024,Unsafe Act,Electrical,1
+Site_10,27-11-2024,Equipment Defect,Electrical,0
+Site_10,05-11-2024,Overdue Inspection,Traffic,1
+Site_10,03-11-2024,Overdue Inspection,Traffic,1
+Site_10,28-11-2024,Overdue Inspection,Fire,0
+Site_10,06-11-2024,Overdue Inspection,Confined Space,1
+Site_10,14-11-2024,Near Miss,Electrical,1
+Site_10,21-11-2024,Near Miss,Traffic,1
+Site_10,25-11-2024,Overdue Inspection,Working at Height,1
+Site_10,19-11-2024,Near Miss,Electrical,1
+Site_10,23-11-2024,Training Gap,Fire,1
+Site_10,14-11-2024,Equipment Defect,Traffic,1
+Site_10,15-12-2024,Equipment Defect,Lifting,1
+Site_10,07-12-2024,Overdue Inspection,Confined Space,1
+Site_10,03-12-2024,Training Gap,Electrical,1
+Site_10,18-12-2024,Unsafe Act,Electrical,1
+Site_10,06-12-2024,Equipment Defect,Lifting,0
+Site_10,20-12-2024,Unsafe Act,Lifting,1
+Site_10,22-12-2024,Overdue Inspection,Traffic,1
+Site_10,02-12-2024,Equipment Defect,Electrical,1
+Site_10,13-12-2024,Near Miss,Working at Height,0
+Site_10,09-12-2024,Near Miss,Lifting,1
+Site_10,04-12-2024,Unsafe Act,Lifting,1

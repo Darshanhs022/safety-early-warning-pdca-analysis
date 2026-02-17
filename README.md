@@ -1,46 +1,56 @@
 SAFETY EARLY WARNING SIGNALS & PDCA EFFECTIVENESS ANALYSIS
-=========================================================
+=============================================================
+
 
 OVERVIEW
---------
+-------------------------------------------------------------
 
-This project looks at whether early safety warning signals and PDCA system
-effectiveness influence future safety incidents.
+This project examines whether early safety warning signals and PDCA system effectiveness are associated with future safety incidents.
 
-The focus is NOT on prediction, but on understanding:
+The focus is not prediction, but structured evaluation:
 
-- whether warning signs tend to appear before incidents, and
-- whether gaps in organisational learning explain why issues repeat.
+- Do warning signals appear before incidents?
+- Does weak organisational learning contribute to repeat issues?
 
-The analysis is time-aware, rule-based, and aligned with PDCA / audit
-maturity thinking.
+The analysis is:
+- Time-aware
+- Rule-based
+- Aligned with PDCA / audit maturity thinking
+
+All data used in this repository is simulated for analytical demonstration purposes.
+
 
 
 DATA DESCRIPTION
-----------------
+-------------------------------------------------------------
 
-Three datasets are used, each representing a different part of the safety
-system.
+Three datasets represent different layers of a typical safety management system.
+
 
 
 1. MONTHLY SAFETY SNAPSHOT (OUTCOMES)
-------------------------------------
+-------------------------------------------------------------
 
-This dataset represents what actually happened:
+Represents what actually happened:
 
 - Incidents
 - Near misses
 - NCRs
 - Manhours
 
-These are converted into rates and severity buckets to allow fair comparison
-across sites.
+These are converted into:
+
+- Rates per 100,000 manhours
+- Severity bucket classification (0 / 1–2 / >2 incidents)
+
+This provides a consistent outcome baseline across sites.
+
 
 
 2. EARLY WARNING SIGNALS (LEADING INDICATORS)
----------------------------------------------
+-------------------------------------------------------------
 
-This dataset captures what was noticed early:
+Captures operational safety observations:
 
 - Near misses
 - Unsafe acts
@@ -48,157 +58,123 @@ This dataset captures what was noticed early:
 - Training gaps
 - Equipment defects
 
-Each signal has an associated action closure status, which allows analysis of
-ignored warnings.
+Signals are aggregated monthly by site.
+
+An ignored_signal_rate metric is calculated to measure response quality.
+
+This separates:
+
+Detection  →  Warnings observed  
+Response   →  Warnings closed  
+
 
 
 3. PDCA EFFECTIVENESS (SYSTEM LEARNING)
---------------------------------------
+-------------------------------------------------------------
 
-This dataset reflects organisational learning behaviour derived from audit
-findings:
+Derived from audit findings:
 
 - PDCA phase of failure (Plan / Do / Check / Act)
-- Whether findings are repeated
-- Whether corrective actions were closed on time
-
-This dataset helps explain WHY problems persist, not how many occur.
-
-
-ANALYSIS APPROACH
------------------
-
-The analysis follows a step-by-step logical flow, keeping datasets separate
-until meaningful indicators are created.
-
-
-STEP 1 — PREPARE MONTHLY SAFETY OUTCOMES
----------------------------------------
-
-- Data is sorted by site and month
-- Incident, near-miss, and NCR rates are calculated per 100,000 manhours
-- A simple incident severity flag is created:
-
-    0 → No incidents
-    1 → 1–2 incidents
-    2 → More than 2 incidents
-
-This provides a stable outcome baseline.
-
-
-STEP 2 — AGGREGATE EARLY WARNING SIGNALS
----------------------------------------
-
-- Raw signal types are grouped into:
-    - Behavioural
-    - Systemic
-    - Technical
-
-- Signals are aggregated monthly by site:
-    - Total signals
-    - Signals by category
-    - ignored_signal_rate (signals not closed)
-
-This helps separate detection from response.
-
-
-STEP 3 — DETECT SIGNAL SPIKES
------------------------------
-
-To identify abnormal increases in warnings:
-
-- A 3-month rolling average of total signals is calculated per site
-- A signal_spike flag is created when current signals exceed this baseline
-
-This mirrors practical early warning logic without relying on complex models.
-
-Observation:
-Signal spikes occurred intermittently rather than continuously, which suggests
-meaningful variation rather than noise.
-
-
-STEP 4 — MEASURE PDCA SYSTEM BEHAVIOUR
--------------------------------------
-
-Audit findings are converted into monthly system indicators:
-
-- Distribution of findings across PDCA phases
 - Repeat finding rate
 - On-time action closure rate
 
-From these, two learning indicators are constructed:
+Two composite indicators are created:
 
-Do Dominance:
-- Difference between execution-related failures and improvement-related failures
-- High values indicate strong execution focus but weaker corrective learning
+Do Dominance  
+= Difference between execution-related and improvement-related findings.
 
-Learning Gap:
-- Joint indicator combining:
-    - repeated problems, and
-    - delayed corrective actions
-- High values occur only when problems repeat AND fixes are delayed
+Learning Gap  
+= Repeat rate × delayed action rate  
+  (Joint learning failure indicator)
 
-
-STEP 5 — COMBINE DATA AND APPLY TIME LAG
----------------------------------------
-
-- All datasets are merged at site × month level
-- Safety outcomes are lagged by one month to avoid same-month correlation
-
-This allows analysis of:
-"What happened AFTER the warnings and system behaviour?"
+This dataset captures system learning behaviour rather than incident volume.
 
 
-KEY FINDINGS
-------------
 
-1) Early warning signals precede incidents
-------------------------------------------
+ANALYSIS APPROACH
+-------------------------------------------------------------
 
-Months flagged with signal_spike = TRUE showed higher average incidents and
-severity in the following month compared to non-spike months.
+The analysis follows a structured sequence:
 
-This suggests that warning signs are often present before outcomes worsen.
+1. Prepare monthly outcomes  
+2. Aggregate early warning signals  
+3. Construct learning indicators  
+4. Merge datasets at site × month level  
+5. Apply one-month lag to outcomes  
+6. Perform statistical validation  
 
+Lagging outcomes ensures directional comparison:
 
-2) Ignored signals are strongly associated with worse outcomes
---------------------------------------------------------------
-
-Months with a high ignored signal rate (> ~50%) were followed by:
-
-- higher incident counts
-- higher severity categories
-
-This indicates that response failure, rather than detection failure, is a key
-risk driver.
+"What happened AFTER system behaviour and warning signals?"
 
 
-3) PDCA imbalance explains repeat failures
-------------------------------------------
 
-Sites/months with BOTH:
+STATISTICAL VALIDATION
+-------------------------------------------------------------
 
-- high do_dominance, AND
-- high learning_gap
+Group comparisons were tested using independent t-tests.
 
-showed higher recurrence of incidents in subsequent months.
 
-This confirms that issues persist when:
+Signal Spike Effect
 
-- execution outpaces learning, and
-- corrective actions are delayed.
+- Signal spike months showed slightly higher next-month incidents.
+- The difference was not statistically significant (p ≈ 0.69).
+
+Interpretation:
+Abnormal signal volume alone does not strongly explain incident increases.
+
+
+
+Ignored Signal Effect
+
+- Months with high ignored signal rates (> 50%) showed significantly higher next-month incidents.
+- This result was statistically significant (p ≈ 0.018).
+
+Interpretation:
+Response failure, rather than detection failure, is more strongly associated with adverse outcomes.
+
+This was the most statistically robust finding in the analysis.
+
+
+
+Learning Gap Effect
+
+- Higher learning gap months showed moderately higher next-month incidents.
+- The difference was not statistically significant (p ≈ 0.27).
+
+Interpretation:
+Learning failures may be interaction-driven rather than linearly predictive on their own.
+
+
+
+PDCA Phase Correlation
+
+- Linear correlations between individual PDCA phase proportions and next-month incidents were weak.
+
+Interpretation:
+System behaviour is likely more complex than a simple one-variable relationship.
+
+
+
+KEY INSIGHTS
+-------------------------------------------------------------
+
+- Warning signals alone are not sufficient predictors of incidents.
+- The strongest observable relationship was between ignored signals and future incidents.
+- Organisational response quality appears more important than raw signal volume.
+- PDCA imbalance and learning failures likely influence outcomes through interaction effects rather than direct linear relationships.
+
 
 
 CONCLUSION
-----------
+-------------------------------------------------------------
 
-The analysis shows that safety failures are largely systemic rather than
-accidental.
+This analysis demonstrates that:
 
-- Early warning signals are present
-- The main weakness lies in delayed response and weak learning loops
-- PDCA "Act" phase effectiveness plays a critical role in preventing repeat
-  incidents
+- Early warning systems generate meaningful signals.
+- The quality and timeliness of response plays a larger role than detection volume.
+- System learning behaviour is complex and not fully captured by single metrics.
 
-Improving organisational learning speed can have a greater impact than adding
-more controls or inspections.
+Rather than proving simple predictive relationships, the study highlights the importance of validating assumptions with statistical testing.
+
+The results emphasise that improving response discipline may be more impactful than increasing inspection intensity.
